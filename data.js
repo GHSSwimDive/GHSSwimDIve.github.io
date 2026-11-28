@@ -162,6 +162,240 @@ window.NEWSLETTER = {
  "workerApi": "https://script.google.com/macros/s/AKfycbw4O038bKHbrOf7jVuoG1xJKRNbRgHLvJfHO1ib_bhji-evfAPRPaZYySJULLCC2nYyvw/exec",
  "issues": [
   {
+   "id": "2026-11-30",
+   "draft": "Draft: not live yet. Tell Claude when to publish.",
+   "season": "2026-27",
+   "kicker": "Week of Nov 30, 2026",
+   "title": "Three-Meet Week!",
+   "stats": [],
+   "shouts": [],
+   "callouts": [],
+   "links": [],
+   "intro": [
+    {
+     "hype": "🏊 Two meets down, **three to go this week**: Concord, Plymouth and our home **RedHawk Invite**!"
+    },
+    "[[A sentence or two to open: how the first two meets felt overall.]]",
+    {
+     "alert": "😴🍝 **Three meets in five days means rest and nutrition matter as much as practice.** See the checklist below."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Meet recap",
+     "body": [
+      "**Tuesday vs. Rochester (home):** [[Rochester recap: score/result, highlights, best times, first-meet moments.]]",
+      "**Saturday @ South Bend Riley:** [[Riley recap: result, highlights, standout swims and dives.]]"
+     ]
+    },
+    {
+     "h": "What we're thankful for",
+     "body": [
+      "[[What the team is thankful for this Thanksgiving: your words, or answers you gathered from the athletes.]]"
+     ]
+    },
+    {
+     "h": "Three meets this week",
+     "style": "hot",
+     "body": [
+      "**Tuesday, Dec 1 @ Concord · 5:00 PM.** [[Bus time: leaves GHS at ___.]]",
+      "**Thursday, Dec 3 · Northridge & Plymouth, at Plymouth · 5:30 PM.** [[Bus time: leaves GHS at ___.]]",
+      "**Saturday, Dec 5 · RedHawk Invite (home) · 10:00 AM.** [[Athlete arrival time.]]",
+      "**Parents:** the RedHawk Invite is our big home meet, and we still need **5 timers and 2 concession stand helpers**. Sign up on the **Meet Workers** tab. Workers get in free, and no experience is needed for timing."
+     ]
+    },
+    {
+     "h": "Rest & nutrition",
+     "style": "fees",
+     "body": [
+      "With three meets this week, how you recover between them matters just as much as how hard you swim. Small habits add up fast.",
+      {
+       "h": "Your recovery checklist",
+       "list": [
+        "**Sleep 8+ hours every night.** Phones away at bedtime. This is the #1 thing you can do.",
+        "**Eat a real lunch** on meet days, and bring a **full snack** (like a sandwich, fruit or veggies) to eat after school before the bus.",
+        "**Refuel within an hour after the meet:** carbs plus protein, like chocolate milk, a sandwich or a Subway sub.",
+        "**Hydrate all day**, not just at the pool. Keep your water bottle with you at school.",
+        "**Get homework done early** so a late meet night doesn't turn into a late study night."
+       ],
+       "foot": "Parents: you can help by planning an easy, filling dinner or snack for the nights we get home late."
+      }
+     ]
+    }
+   ],
+   "surveyCorner": {
+    "title": "Survey Corner",
+    "blocks": [
+     {
+      "h": "Coaches dance party: who wins?",
+      "items": [
+       {
+        "t": "Coach Caleb",
+        "n": 21
+       },
+       {
+        "t": "Coach Rupp",
+        "n": 3
+       },
+       {
+        "t": "Coach Joey",
+        "n": 1
+       },
+       {
+        "t": "Coach Alexa",
+        "n": 1
+       },
+       {
+        "t": "Coach Rick",
+        "n": 1
+       }
+      ],
+      "answer": "**Coach Caleb in a landslide!** Songs on repeat included the Macarena, California Gurls, Thriller, Raining Tacos and the Cha Cha Slide."
+     },
+     {
+      "h": "Weirdly true pop quiz: a wild turkey can...",
+      "items": [
+       {
+        "t": "All of the above: 23",
+        "n": 1
+       },
+       {
+        "t": "Run about 25 mph: 7",
+        "n": 1
+       },
+       {
+        "t": "Swim: 2",
+        "n": 1
+       }
+      ],
+      "answer": "**The answer: all of the above!** Wild turkeys can **swim** (they tuck their wings and kick), **run about 25 mph** and **fly in short bursts up to about 55 mph**. 23 of you got it right!"
+     },
+     {
+      "h": "If Thanksgiving dinner swam a relay, who's the anchor leg?",
+      "items": [
+       {
+        "t": "Pumpkin pie",
+        "n": 7
+       },
+       {
+        "t": "Turkey",
+        "n": 6
+       },
+       {
+        "t": "Mashed potatoes",
+        "n": 5
+       },
+       {
+        "t": "Mac & cheese",
+        "n": 5
+       },
+       {
+        "t": "Rolls",
+        "n": 4
+       },
+       "Stuffing",
+       "Green bean casserole",
+       "Pozole",
+       "Apple pie",
+       "Ham (the brown sugar makes it go faster)"
+      ]
+     }
+    ]
+   },
+   "schedule": [
+    {
+     "dow": "Mon",
+     "date": "Nov 30",
+     "items": [
+      {
+       "time": "3:45–6:00 PM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Tue",
+     "date": "Dec 1",
+     "items": [
+      {
+       "time": "6:00–7:00 AM",
+       "what": "Weights (optional)",
+       "where": "GHS weight room · Interra Gym entrance",
+       "tag": "weights"
+      },
+      {
+       "time": "5:00 PM",
+       "what": "Meet @ Concord",
+       "where": "[[Bus leaves GHS at ___]]",
+       "tag": "event"
+      }
+     ]
+    },
+    {
+     "dow": "Wed",
+     "date": "Dec 2",
+     "items": [
+      {
+       "time": "3:45–6:00 PM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Thu",
+     "date": "Dec 3",
+     "items": [
+      {
+       "time": "6:00–7:00 AM",
+       "what": "Weights (optional)",
+       "where": "GHS weight room · Interra Gym entrance",
+       "tag": "weights"
+      },
+      {
+       "time": "5:30 PM",
+       "what": "Meet: Northridge & Plymouth",
+       "where": "At Plymouth · [[Bus leaves GHS at ___]]",
+       "tag": "event"
+      }
+     ]
+    },
+    {
+     "dow": "Fri",
+     "date": "Dec 4",
+     "items": [
+      {
+       "time": "[[time]]",
+       "what": "[[Friday practice before the Invite]]",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Sat",
+     "date": "Dec 5",
+     "items": [
+      {
+       "time": "10:00 AM",
+       "what": "RedHawk Invite (home)",
+       "where": "GCS Aquatic Center · [[athletes arrive by ___]]",
+       "tag": "event"
+      }
+     ]
+    }
+   ],
+   "survey": [
+    {
+     "label": "Athlete Survey",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc2_dsegA-yGNCELVGReGm3awXHFkTacmO3gj82HcAslyJZHg/viewform"
+    }
+   ]
+  },
+  {
    "id": "2026-11-23",
    "season": "2026-27",
    "kicker": "Week of Nov 23, 2026",
