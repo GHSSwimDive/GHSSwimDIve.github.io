@@ -295,7 +295,7 @@ window.NEWSLETTER = {
         "**Tuesday (Concord):** swimmers meet **inside the Interra Gym doors at 4:15 PM**. The bus leaves GHS at **4:30 PM**. Divers leave at **3:30 PM** from outside the athletic office, on an SPV.",
         "**Thursday (Plymouth):** swimmers meet **inside the Interra Gym doors by 3:45 PM**. The bus leaves GHS at **4:00 PM**. Divers leave at **3:20 PM** from outside the athletic office."
        ],
-       "foot": "**Swimmers:** you'll have plenty of time after school to eat a larger snack (sandwich, veggies, fruit, etc.) in the cafeteria. Then head to the Interra Gym doors, so we don't disrupt the homework help going on in the cafeteria."
+       "foot": "**Swimmers:** you'll have plenty of time after school to eat a larger snack (sandwich, veggies, fruit, etc.) in the cafeteria. Then head to the Interra Gym doors, so we don't disrupt the homework help going on in the cafeteria. **Pick-up:** both buses return to **GHS** after the meet."
       },
       "**Plymouth tickets:** **$6** for adults and students, at the gate (cash or credit) or online at [gopilgrimsgorockies.com/Tickets](https://gopilgrimsgorockies.com/Tickets). Pass-outs are for adults only, and **NLC passes are honored**.",
       "**Saturday, Dec 5 · RedHawk Invite (home) · 10:00 AM.** GHS athletes need to be at the pool by **7:50 AM**.",
@@ -1668,7 +1668,7 @@ window.NEWSLETTER = {
     "d": "2026-12-05",
     "t": "10:00 AM",
     "n": "Goshen Invite",
-    "s": "To be confirmed",
+    "s": "Athletes arrive by 7:50 AM",
     "tag": "home"
    },
    {
