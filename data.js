@@ -167,7 +167,24 @@ window.NEWSLETTER = {
    "season": "2026-27",
    "kicker": "Week of Nov 30, 2026",
    "title": "Three-Meet Week!",
-   "stats": [],
+   "stats": [
+    {
+     "n": "133–47",
+     "l": "Girls vs. Rochester"
+    },
+    {
+     "n": "126–40",
+     "l": "Boys vs. Rochester"
+    },
+    {
+     "n": "139–39",
+     "l": "Girls @ Riley"
+    },
+    {
+     "n": "117–53",
+     "l": "Boys @ Riley"
+    }
+   ],
    "shouts": [],
    "callouts": [],
    "links": [],
@@ -175,7 +192,7 @@ window.NEWSLETTER = {
     {
      "hype": "🏊 Two meets down, **three to go this week**: Concord, Plymouth and our home **RedHawk Invite**!"
     },
-    "[[A sentence or two to open: how the first two meets felt overall.]]",
+    "**It's amazing to see the improvements from meet 1 to meet 2 this week!** Two meets, four wins, and a lot of first-time events.",
     {
      "alert": "😴🍝 **Three meets in five days means rest and nutrition matter as much as practice.** See the checklist below."
     }
@@ -184,8 +201,10 @@ window.NEWSLETTER = {
     {
      "h": "Meet recap",
      "body": [
-      "**Tuesday vs. Rochester (home):** [[Rochester recap: score/result, highlights, best times, first-meet moments.]]",
-      "**Saturday @ South Bend Riley:** [[Riley recap: result, highlights, standout swims and dives.]]"
+      "**Tuesday vs. Rochester (home):** the girls won **133–47** and the boys won **126–40**.",
+      "**Saturday @ South Bend Riley:** the girls won **139–39** and the boys won **117–53**.",
+      "We're also proud of our **new swimmers** and what they were able to contribute to the team. A lot of athletes swam **new events**, we've already had a good showing, and we plan to get even better.",
+      "Full results: [Rochester (PDF)](https://ghsswimdive.github.io/results/2026-11-24-rochester.pdf) · [Riley (PDF)](https://ghsswimdive.github.io/results/2026-11-28-riley.pdf)"
      ]
     },
     {
@@ -198,10 +217,19 @@ window.NEWSLETTER = {
      "h": "Three meets this week",
      "style": "hot",
      "body": [
-      "**Tuesday, Dec 1 @ Concord · 5:00 PM.** [[Bus time: leaves GHS at ___.]]",
-      "**Thursday, Dec 3 · Northridge & Plymouth, at Plymouth · 5:30 PM.** [[Bus time: leaves GHS at ___.]]",
+      "Tuesday and Thursday are both **away conference (NLC) meets**, and Saturday is our big home meet.",
+      "**Tuesday, Dec 1 @ Concord · diving starts 5:00 PM.** Concord has at least 1 boy diver and maybe a few girls. After diving, they'll reset the pool and swimmers get a **mandatory 40-minute warm-up**, so swimming will probably start soon after 6:00 PM. [[Bus time: leaves GHS at ___.]]",
+      "**Thursday, Dec 3 · Northridge & Plymouth · diving starts 5:30 PM.** This meet is **NOT at Plymouth High School.** It's at the **Plymouth Aquatic Center (Leanne Senter Pool), 2740 Miller Dr, Plymouth, IN 46563**, about an hour from Goshen. [[Bus time: leaves GHS at ___.]]",
+      "**Plymouth tickets:** **$6** for adults and students, at the gate (cash or credit) or online at [gopilgrimsgorockies.com/Tickets](https://gopilgrimsgorockies.com/Tickets). Pass-outs are for adults only, and **NLC passes are honored**.",
       "**Saturday, Dec 5 · RedHawk Invite (home) · 10:00 AM.** [[Athlete arrival time.]]",
       "**Parents:** the RedHawk Invite is our big home meet, and we still need **5 timers and 2 concession stand helpers**. Sign up on the **Meet Workers** tab. Workers get in free, and no experience is needed for timing."
+     ]
+    },
+    {
+     "h": "Practice schedule changes",
+     "body": [
+      "**No practice Friday morning.** Thursday will be a late night (Plymouth is about an hour away), so we want everyone to rest. Instead, there's an **optional practice Friday, 3:45–5:30 PM**, during the divers' practice time.",
+      "For the most up-to-date practice times, check the **weekly schedule** on this website. It gets updated as soon as anything changes."
      ]
     },
     {
@@ -327,8 +355,8 @@ window.NEWSLETTER = {
       },
       {
        "time": "5:00 PM",
-       "what": "Meet @ Concord",
-       "where": "[[Bus leaves GHS at ___]]",
+       "what": "Meet @ Concord (NLC) · diving first",
+       "where": "Swimming starts after 6:00 PM · [[bus leaves GHS at ___]]",
        "tag": "event"
       }
      ]
@@ -357,8 +385,8 @@ window.NEWSLETTER = {
       },
       {
        "time": "5:30 PM",
-       "what": "Meet: Northridge & Plymouth",
-       "where": "At Plymouth · [[Bus leaves GHS at ___]]",
+       "what": "Meet: Northridge & Plymouth (NLC) · diving first",
+       "where": "Plymouth Aquatic Center · 2740 Miller Dr, Plymouth · [[bus leaves GHS at ___]]",
        "tag": "event"
       }
      ]
@@ -368,9 +396,15 @@ window.NEWSLETTER = {
      "date": "Dec 4",
      "items": [
       {
-       "time": "[[time]]",
-       "what": "[[Friday practice before the Invite]]",
-       "where": "Pool",
+       "time": "No morning practice",
+       "what": "Rest up after the late Thursday meet",
+       "where": "",
+       "tag": "event"
+      },
+      {
+       "time": "3:45–5:30 PM",
+       "what": "Optional practice",
+       "where": "Pool · during divers' practice time",
        "tag": "pool"
       }
      ]
