@@ -299,7 +299,7 @@ window.NEWSLETTER = {
       },
       "**Plymouth tickets:** **$6** for adults and students, at the gate (cash or credit) or online at [gopilgrimsgorockies.com/Tickets](https://gopilgrimsgorockies.com/Tickets). Pass-outs are for adults only, and **NLC passes are honored**.",
       "**Saturday, Dec 5 · RedHawk Invite (home) · 10:00 AM.** GHS athletes need to be at the pool by **7:50 AM**.",
-      "**Parents:** the RedHawk Invite is our big home meet, and we still need **5 timers and 2 concession stand helpers**. Sign up on the **Meet Workers** tab. Workers get in free, and no experience is needed for timing."
+      "**Parents:** the RedHawk Invite is our big home meet, and we still need **3 timers and 2 concession stand helpers**. Sign up on the **Meet Workers** tab. Workers get in free, and no experience is needed for timing."
      ]
     },
     {
