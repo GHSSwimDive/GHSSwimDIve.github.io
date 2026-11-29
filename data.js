@@ -190,7 +190,7 @@ window.NEWSLETTER = {
    "links": [],
    "intro": [
     {
-     "hype": "🏊 Two meets down, **three to go this week**: Concord, Plymouth and our home **RedHawk Invite**!"
+     "hype": "🏊 Two meets down, **three to go this week**: Concord, Plymouth & Northridge, and our home **RedHawk Invite**!"
     },
     "**It's amazing to see the improvements from meet 1 to meet 2 this week!** Two meets, four wins, and a lot of first-time events.",
     {
@@ -218,17 +218,25 @@ window.NEWSLETTER = {
      "style": "hot",
      "body": [
       "Tuesday and Thursday are both **away conference (NLC) meets**, and Saturday is our big home meet.",
-      "**Tuesday, Dec 1 @ Concord · diving starts 5:00 PM.** Concord has at least 1 boy diver and maybe a few girls. After diving, they'll reset the pool and swimmers get a **mandatory 40-minute warm-up**, so swimming will probably start soon after 6:00 PM. [[Bus time: leaves GHS at ___.]]",
-      "**Thursday, Dec 3 · Northridge & Plymouth · diving starts 5:30 PM.** This meet is **NOT at Plymouth High School.** It's at the **Plymouth Aquatic Center (Leanne Senter Pool), 2740 Miller Dr, Plymouth, IN 46563**, about an hour from Goshen. [[Bus time: leaves GHS at ___.]]",
+      "**Tuesday, Dec 1 @ Concord · diving starts 5:00 PM.** Concord has at least 1 boy diver and maybe a few girls. After diving, they'll reset the pool and swimmers get a **mandatory 40-minute warm-up**, so swimming will probably start soon after 6:00 PM.",
+      "**Thursday, Dec 3 · Northridge & Plymouth · diving starts 5:30 PM.** This meet is **NOT at Plymouth High School.** It's at the **Plymouth Aquatic Center (Leanne Senter Pool), 2740 Miller Dr, Plymouth, IN 46563**, about an hour from Goshen.",
+      {
+       "h": "Bus times",
+       "list": [
+        "**Tuesday (Concord):** swimmers meet **inside the Interra Gym doors at 4:15 PM**. The bus leaves GHS at **4:30 PM**. Divers leave at **3:30 PM** from outside the athletic office, on an SPV.",
+        "**Thursday (Plymouth):** swimmers meet **inside the Interra Gym doors by 3:45 PM**. The bus leaves GHS at **4:00 PM**. Divers leave at **3:20 PM** from outside the athletic office."
+       ],
+       "foot": "**Swimmers:** you'll have plenty of time after school to eat a larger snack (sandwich, veggies, fruit, etc.) in the cafeteria. Then head to the Interra Gym doors, so we don't disrupt the homework help going on in the cafeteria."
+      },
       "**Plymouth tickets:** **$6** for adults and students, at the gate (cash or credit) or online at [gopilgrimsgorockies.com/Tickets](https://gopilgrimsgorockies.com/Tickets). Pass-outs are for adults only, and **NLC passes are honored**.",
-      "**Saturday, Dec 5 · RedHawk Invite (home) · 10:00 AM.** [[Athlete arrival time.]]",
+      "**Saturday, Dec 5 · RedHawk Invite (home) · 10:00 AM.** GHS athletes need to be at the pool by **7:50 AM**.",
       "**Parents:** the RedHawk Invite is our big home meet, and we still need **5 timers and 2 concession stand helpers**. Sign up on the **Meet Workers** tab. Workers get in free, and no experience is needed for timing."
      ]
     },
     {
      "h": "Practice schedule changes",
      "body": [
-      "**No practice Friday morning.** Thursday will be a late night (Plymouth is about an hour away), so we want everyone to rest. Instead, there's an **optional practice Friday, 3:45–5:30 PM**, during the divers' practice time.",
+      "**No swim practice Friday morning.** Thursday will be a late night (Plymouth is about an hour away), so we want everyone to rest. Instead, swimmers have an **optional practice Friday, 3:45–5:30 PM**. Divers practice at their usual time.",
       "For the most up-to-date practice times, check the **weekly schedule** on this website. It gets updated as soon as anything changes."
      ]
     },
@@ -241,7 +249,7 @@ window.NEWSLETTER = {
        "h": "Your recovery checklist",
        "list": [
         "**Sleep 8+ hours every night.** Phones away at bedtime. This is the #1 thing you can do.",
-        "**Eat a real lunch** on meet days, and bring a **full snack** (like a sandwich, fruit or veggies) to eat after school before the bus.",
+        "**Eat a real lunch** on meet days, and eat a **larger snack** (sandwich, veggies, fruit, etc.) in the cafeteria after school before the bus.",
         "**Refuel within an hour after the meet:** carbs plus protein, like chocolate milk, a sandwich or a Subway sub.",
         "**Hydrate all day**, not just at the pool. Keep your water bottle with you at school.",
         "**Get homework done early** so a late meet night doesn't turn into a late study night."
@@ -354,9 +362,21 @@ window.NEWSLETTER = {
        "tag": "weights"
       },
       {
+       "time": "3:30 PM",
+       "what": "Divers leave for Concord (SPV)",
+       "where": "Outside the athletic office",
+       "tag": "event"
+      },
+      {
+       "time": "4:15 PM",
+       "what": "Swimmers meet · bus leaves 4:30",
+       "where": "Inside the Interra Gym doors",
+       "tag": "event"
+      },
+      {
        "time": "5:00 PM",
        "what": "Meet @ Concord (NLC) · diving first",
-       "where": "Swimming starts after 6:00 PM · [[bus leaves GHS at ___]]",
+       "where": "Swimming starts after 6:00 PM",
        "tag": "event"
       }
      ]
@@ -384,9 +404,21 @@ window.NEWSLETTER = {
        "tag": "weights"
       },
       {
+       "time": "3:20 PM",
+       "what": "Divers leave for Plymouth",
+       "where": "Outside the athletic office",
+       "tag": "event"
+      },
+      {
+       "time": "3:45 PM",
+       "what": "Swimmers meet · bus leaves 4:00",
+       "where": "Inside the Interra Gym doors",
+       "tag": "event"
+      },
+      {
        "time": "5:30 PM",
        "what": "Meet: Northridge & Plymouth (NLC) · diving first",
-       "where": "Plymouth Aquatic Center · 2740 Miller Dr, Plymouth · [[bus leaves GHS at ___]]",
+       "where": "Plymouth Aquatic Center · 2740 Miller Dr, Plymouth",
        "tag": "event"
       }
      ]
@@ -403,8 +435,14 @@ window.NEWSLETTER = {
       },
       {
        "time": "3:45–5:30 PM",
-       "what": "Optional practice",
-       "where": "Pool · during divers' practice time",
+       "what": "Divers: practice",
+       "where": "Pool",
+       "tag": "pool"
+      },
+      {
+       "time": "3:45–5:30 PM",
+       "what": "Swimmers: optional practice",
+       "where": "Pool",
        "tag": "pool"
       }
      ]
@@ -414,9 +452,15 @@ window.NEWSLETTER = {
      "date": "Dec 5",
      "items": [
       {
+       "time": "7:50 AM",
+       "what": "GHS athletes arrive",
+       "where": "GCS Aquatic Center",
+       "tag": "event"
+      },
+      {
        "time": "10:00 AM",
        "what": "RedHawk Invite (home)",
-       "where": "GCS Aquatic Center · [[athletes arrive by ___]]",
+       "where": "GCS Aquatic Center",
        "tag": "event"
       }
      ]
