@@ -270,7 +270,7 @@ window.NEWSLETTER = {
       "With Thanksgiving this past week, I want to take a moment to say thank you.",
       {
        "h": "We're thankful for...",
-       "tone": "blue",
+       "tone": "purple",
        "list": [
         "**Our swimmers and divers**, for showing up consistently, putting in the work, and listening to feedback and putting it into action.",
         "**Our leaders**, the athletes who have stepped up and taken on a bigger role in their training groups.",
