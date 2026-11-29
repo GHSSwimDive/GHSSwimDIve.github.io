@@ -208,6 +208,67 @@ window.NEWSLETTER = {
      ]
     },
     {
+     "h": "Personal bests",
+     "body": [
+      "**38 personal bests in two meets!** Biggest drops: **Christian** took **23.26 seconds** off his 200 free, **Kellan** dropped **16.48** in the 500 free, and **Caleb** dropped **7.95** in the 50 free and **6.58** in the 100 back.",
+      {
+       "h": "Tuesday vs. Rochester",
+       "list": [
+        "**Ava** · 50 back (relay lead-off) · 34.21 (**−1.44**)",
+        "**Angel** · 100 free (relay lead-off) · 59.16 (**−0.35**)",
+        "**Christian** · 200 free · 2:03.15 (**−23.26**)",
+        "**Christian** · 100 free (relay lead-off) · 55.68 (**−1.19**)",
+        "**Ciarán** · 100 free · 1:21.33 (first time!)",
+        "**Evy** · 50 free · 29.76 (**−0.07**)",
+        "**Jessica** · 50 free · 36.98 (**−0.54**)",
+        "**JP** · 50 back (relay lead-off) · 28.42 (**−0.39**)",
+        "**JP** · 100 breast · 1:12.96 (**−0.35**)",
+        "**Lauren** · 100 fly · 1:05.50 (**−1.59**)",
+        "**Liam** · 100 breast · 1:10.21 (**−3.34**)",
+        "**Luvan** · 100 fly · 1:00.72 (**−2.44**)",
+        "**Mauro** · 50 free · 26.73 (**−1.39**)",
+        "**Mauro** · 100 free · 1:01.91 (**−2.07**)",
+        "**Milo** · 50 free · 25.09 (**−0.57**)",
+        "**Morgan** · 100 free · 1:00.97 (**−0.25**)",
+        "**Morgan** · 50 free (relay lead-off) · 28.29 (**−0.01**)",
+        "**Naomi** · 200 free · 2:33.37 (first time!)",
+        "**Natalie** · 50 free · 29.35 (**−0.36**)",
+        "**Sophie** · 50 free (relay lead-off) · 31.81 (**−0.24**)",
+        "**Val** · 50 free (relay lead-off) · 36.95 (first time!)"
+       ]
+      },
+      {
+       "h": "Saturday @ South Bend Riley",
+       "list": [
+        "**Alec** · 100 breast · 1:32.99 (first time!)",
+        "**Caleb** · 50 free · 27.87 (**−7.95**)",
+        "**Caleb** · 100 back · 1:17.42 (**−6.58**)",
+        "**Evy** · 50 free · 28.61 (**−1.15**)",
+        "**Frida** · 500 free · 7:56.09 (**−5.79**)",
+        "**JP** · 100 fly · 1:03.19 (**−0.85**)",
+        "**Kellan** · 500 free · 6:05.82 (**−16.48**)",
+        "**Lauren** · 200 IM · 2:31.07 (**−2.10**)",
+        "**Liam** · 100 free · 54.01 (**−0.14**)",
+        "**Liam** · 100 breast · 1:10.16 (**−0.05**)",
+        "**Mauro** · 100 free · 1:01.77 (**−0.14**)",
+        "**Milo** · 50 free · 24.93 (**−0.16**)",
+        "**Natalie** · 200 free · 2:32.26 (**−2.97**)",
+        "**Natalie** · 100 free · 1:04.70 (**−0.06**)",
+        "**Solomon** · 100 free · 1:12.44 (**−3.69**)",
+        "**Sophie** · 50 free · 31.21 (**−0.60**)",
+        "**Susanna** · 200 free · 2:22.81 (**−0.52**)"
+       ]
+      },
+      {
+       "h": "Welcome to high school swimming!",
+       "list": [
+        "Alec, Ciarán, Cris, Frida, Jasmine, Julian D., Kellan, Maeven, Melany, Naomi, Rebeca, Solomon, Val."
+       ],
+       "foot": "These athletes swam in their **first high school meet** this week. Way to jump in, and we can't wait to watch you keep improving!"
+      }
+     ]
+    },
+    {
      "h": "What we're thankful for",
      "body": [
       "[[What the team is thankful for this Thanksgiving: your words, or answers you gathered from the athletes.]]"
