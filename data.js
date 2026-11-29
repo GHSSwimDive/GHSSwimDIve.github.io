@@ -257,7 +257,7 @@ window.NEWSLETTER = {
       {
        "h": "Welcome to high school swimming!",
        "list": [
-        "**Alec**, **Ciarán**, **Cris**, **Frida**, **Jasmine**, **Julian D.**, **Kellan**, **Maeven**, **Melany**, **Naomi**, **Rebeca**, **Solomon**, **Val**"
+        "**Ciarán**, **Cris**, **Frida**, **Jasmine**, **Julian D.**, **Kellan**, **Maeven**, **Melany**, **Naomi**, **Rebeca**, **Solomon**, **Val**"
        ],
        "foot": "These athletes swam in their **first high school meet** this week. Way to jump in, and we can't wait to watch you keep improving!",
        "tone": "blue"
@@ -267,7 +267,19 @@ window.NEWSLETTER = {
     {
      "h": "What we're thankful for",
      "body": [
-      "[[What the team is thankful for this Thanksgiving: your words, or answers you gathered from the athletes.]]"
+      "With Thanksgiving this past week, I want to take a moment to say thank you.",
+      {
+       "h": "We're thankful for...",
+       "tone": "blue",
+       "list": [
+        "**Our swimmers and divers**, for showing up consistently, putting in the work, and listening to feedback and putting it into action.",
+        "**Our leaders**, the athletes who have stepped up and taken on a bigger role in their training groups.",
+        "**Our facility**, where we have room to spread out and run several things at once, so everyone can work toward their goals.",
+        "**Our coaching staff**, a group that works together and can step into any training group and make a difference.",
+        "**Our parents**, who go the distance to make sure our athletes are taken care of: driving, working meets in the concession stand, timing and running the computers, and coming to watch and cheer on our kids."
+       ]
+      },
+      "**Thank you all. We couldn't do this without you!**"
      ]
     },
     {
