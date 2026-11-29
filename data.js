@@ -163,7 +163,6 @@ window.NEWSLETTER = {
  "issues": [
   {
    "id": "2026-11-30",
-   "draft": "Draft: not live yet. Tell Claude when to publish.",
    "season": "2026-27",
    "kicker": "Week of Nov 30, 2026",
    "title": "Three-Meet Week!",
