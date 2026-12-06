@@ -267,6 +267,56 @@ main #sitealert{padding-block:16px 0}
 .alert-line{background:#FFF4F5;border:2px solid #B3122E;border-left-width:8px;border-radius:10px;padding:10px 14px;color:#8E0E24;font-size:17px}
 .jump{display:inline-block;background:#fff;border:2px solid #B3122E;color:#B3122E!important;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
 #sched{scroll-margin-top:70px}
+/* ===== Per-issue theme: "ice" (navy, teal, gold scoreboard look) ===== */
+#view[data-issue-theme="ice"] .kicker{color:#0E6E8C}
+#view[data-issue-theme="ice"] .hype-line{background:linear-gradient(135deg,#0B2545,#0E6E8C 60%,#13A3B4);box-shadow:0 4px 14px rgba(11,37,69,.35)}
+#view[data-issue-theme="ice"] .hype-line strong,#view[data-issue-theme="ice"] .hype-line b{color:#FFD54A}
+#view[data-issue-theme="ice"] .alert-line{background:#E8F6F8;border-color:#0E6E8C}
+#view[data-issue-theme="ice"] .alert-line,#view[data-issue-theme="ice"] .alert-line strong,#view[data-issue-theme="ice"] .alert-line b,#view[data-issue-theme="ice"] .alert-line a{color:#0B2545}
+#view[data-issue-theme="ice"] .jump{border-color:#0E6E8C;color:#0E6E8C!important}
+#view[data-issue-theme="ice"] .stat{border:0;background:#0B2545}
+#view[data-issue-theme="ice"] .stat b{color:#FFD54A}
+#view[data-issue-theme="ice"] .stat span{color:#CFE3F0}
+#view[data-issue-theme="ice"] section h3{color:#0E6E8C}
+#view[data-issue-theme="ice"] section h3::after{background:linear-gradient(90deg,#13A3B4,transparent)}
+#view[data-issue-theme="ice"] .sec-hot{background:#FFF8E1;border-color:#E0A800}
+#view[data-issue-theme="ice"] .sec-hot h3{color:#8A5A00}
+#view[data-issue-theme="ice"] .sec-hot .prose a{color:#6B4500}
+#view[data-issue-theme="ice"] .day.meet{border-color:#0E6E8C}
+#view[data-issue-theme="ice"] .day.meet .d{background:#0B2545;color:#fff}
+#view[data-issue-theme="ice"] .sc-chips li.top{background:#0B2545;color:#FFD54A;border-color:#0B2545}
+#view[data-issue-theme="ice"] .sc-ans{background:#E8F6F8;border-color:#13A3B4}
+#view[data-issue-theme="ice"] .sc .slabel{color:#0E6E8C}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #view[data-issue-theme="ice"] section h3,:root:not([data-theme="light"]) #view[data-issue-theme="ice"] .sc .slabel,:root:not([data-theme="light"]) #view[data-issue-theme="ice"] .kicker{color:#6FD3E2}}
+:root[data-theme="dark"] #view[data-issue-theme="ice"] section h3,:root[data-theme="dark"] #view[data-issue-theme="ice"] .sc .slabel,:root[data-theme="dark"] #view[data-issue-theme="ice"] .kicker{color:#6FD3E2}
+#view[data-issue-theme="ice"] .sec-hot h3{color:#8A5A00!important}
+.todo.tone-teal{background:#E8F6F8;border-color:#0E6E8C}.todo.tone-teal .todo-h{color:#0E6E8C}.todo.tone-teal li{font-weight:400}.todo.tone-teal strong{font-weight:800}.todo.tone-teal a{color:#0B5A73}
+/* Scoreboard */
+.sb{background:#0B2545;border-radius:16px;padding:16px;color:#fff;box-shadow:0 6px 18px rgba(11,37,69,.3)}
+.sb-title{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:24px;color:#FFD54A;margin:0 0 10px;text-align:center}
+.sb-meet{border-top:1px solid rgba(255,255,255,.15);padding:12px 0 4px}
+.sb-meet:first-of-type{border-top:0;padding-top:0}
+.sb-name{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:15px;color:#7FD3E0;margin:0 0 6px}
+.sb-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:5px 0}
+.sb-who{font-size:16px;line-height:1.25;color:#fff}.sb-who small{display:block;color:#B7C9D8;font-size:13px}
+.sb-score{font-family:"Courier New",ui-monospace,monospace;font-weight:700;font-size:21px;letter-spacing:.04em;background:#061629;color:#FFD54A;border-radius:6px;padding:2px 10px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sb-res{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.06em;width:34px;text-align:center;border-radius:6px;padding:3px 0}
+.sb-res.W{background:#2FB67C;color:#04210F}.sb-res.L{background:#5B6B7C;color:#fff}.sb-res.T{background:#13A3B4;color:#042126}
+.sb-champ{margin-top:6px;text-align:center;background:linear-gradient(135deg,#FFD54A,#F2B705);color:#3A2A00;border-radius:10px;padding:10px;font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.04em;text-transform:uppercase;line-height:1.1}
+.sb-champ small{display:block;font-family:var(--body);font-weight:600;font-size:14px;text-transform:none;letter-spacing:0;margin-top:4px}
+.sb-links{margin:12px 0 0;font-size:14px;text-align:center;color:#B7C9D8}.sb-links a{color:#7FD3E0}
+/* Chips + collapsible full list */
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:6px 0 12px;padding:0}
+.chips li{background:#E8F6F8;color:#0B2545;border:2px solid #13A3B4;border-radius:999px;padding:4px 12px;font-weight:700;font-size:16px}
+.chips li b{background:#0B2545;color:#FFD54A;border-radius:999px;padding:0 8px;margin-left:6px;font-size:14px}
+details.more{margin:12px 0;border:2px solid #0E6E8C;border-radius:12px;background:#F4FBFC}
+details.more>summary{cursor:pointer;padding:10px 14px;font-weight:800;color:#0E6E8C;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"▸ "}
+details.more[open]>summary::before{content:"▾ "}
+details.more>div{padding:0 12px 6px}
+details.more p,details.more li,details.more strong{color:#1F2328}
+
 .res-img{display:block;width:100%;height:auto;border-radius:10px}
 .tm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .tm{border-radius:12px;overflow:hidden;border:2px solid var(--tc);background:var(--surface)}
@@ -511,14 +561,28 @@ function renderResults(R){
   return h+`</div></section>`;
 }
 document.addEventListener("click",e=>{const a=e.target.closest("[data-jump]");if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:"smooth"})});
+function todoBox(p){return `<div class="todo${p.tone?" tone-"+esc(p.tone):""}"><p class="todo-h">${esc(p.h)}</p><ul>${p.list.map(x=>`<li>${inl(x)}</li>`).join("")}</ul>${p.foot?`<p>${inl(p.foot)}</p>`:""}</div>`}
+function bodyItem(p){
+  if(typeof p!=="object")return `<p>${inl(p)}</p>`;
+  if(p.chips)return `<ul class="chips">${p.chips.map(c=>`<li>${esc(c.t)}${c.n?`<b>${esc(String(c.n))}</b>`:""}</li>`).join("")}</ul>`;
+  if(p.collapse)return `<details class="more"><summary>${esc(p.collapse)}</summary><div>${p.items.map(bodyItem).join("")}</div></details>`;
+  return todoBox(p);
+}
+function renderScoreboard(S){
+  let h=`<section class="sb"><p class="sb-title">${esc(S.title||"Scoreboard")}</p>`;
+  S.meets.forEach(m=>{h+=`<div class="sb-meet"><p class="sb-name">${esc(m.name)}</p>${(m.rows||[]).map(r=>`<div class="sb-row"><span class="sb-who">${inl(r.who)}${r.sub?`<small>${inl(r.sub)}</small>`:""}</span><span class="sb-score">${esc(r.score)}</span><span class="sb-res ${esc(r.res)}">${esc(r.res)}</span></div>`).join("")}${m.champ?`<div class="sb-champ">${inl(m.champ)}${m.champSub?`<small>${inl(m.champSub)}</small>`:""}</div>`:""}</div>`});
+  if(S.links)h+=`<p class="sb-links">${inl(S.links)}</p>`;
+  return h+`</section>`;
+}
 function renderIssue(is){
   let h=`<div class="issue-head"><div class="kicker">${esc(is.kicker)}</div><h2>${inl(is.title)}</h2></div>`;
   if(is.draft) h+=`<div class="draft"><b>Draft.</b> ${inl(is.draft)}</div>`;
   if(is.schedule&&is.schedule.length) h+=`<p class="jump-wrap"><a href="#" class="jump" data-jump="sched">📅 See this week's schedule ↓</a></p>`;
   h+=`<div class="prose">${is.intro.map(p=>typeof p==="object"?(p.hype?`<p class="hype-line">${inl(p.hype)}</p>`:`<p class="alert-line">${inl(p.alert)}</p>`):`<p>${inl(p)}</p>`).join("")}</div>`;
   if(is.results) h+=renderResults(is.results);
+  if(is.scoreboard) h+=renderScoreboard(is.scoreboard);
   if(is.stats.length) h+=`<div class="stats">${is.stats.map(s=>`<div class="stat"><b>${esc(s.n)}</b><span>${inl(s.l)}</span></div>`).join("")}</div>`;
-  is.sections.forEach(s=>{h+=`<section${s.style?` class="sec-${esc(s.style)}"`:""}><h3>${esc(s.h)}</h3><div class="prose">${s.img?`<img class="sec-img" src="${esc(s.img)}" alt="${esc(s.imgAlt||"")}">`:""}${s.body.map(p=>typeof p==="object"?`<div class="todo${p.tone?" tone-"+esc(p.tone):""}"><p class="todo-h">${esc(p.h)}</p><ul>${p.list.map(x=>`<li>${inl(x)}</li>`).join("")}</ul>${p.foot?`<p>${inl(p.foot)}</p>`:""}</div>`:`<p>${inl(p)}</p>`).join("")}</div>${s.priorities?`<ol class="prio">${s.priorities.map((x,k)=>`<li><span class="prio-n">${k+1}</span><span class="prio-t">${esc(x)}</span></li>`).join("")}</ol>`:""}</section>`});
+  is.sections.forEach(s=>{h+=`<section${s.style?` class="sec-${esc(s.style)}"`:""}><h3>${esc(s.h)}</h3><div class="prose">${s.img?`<img class="sec-img" src="${esc(s.img)}" alt="${esc(s.imgAlt||"")}">`:""}${s.body.map(bodyItem).join("")}</div>${s.priorities?`<ol class="prio">${s.priorities.map((x,k)=>`<li><span class="prio-n">${k+1}</span><span class="prio-t">${esc(x)}</span></li>`).join("")}</ol>`:""}</section>`});
   const ft=is.feature;
   if(ft) h+=`<section class="feature"><div class="ft-head"><span class="ft-kicker">${esc(ft.kicker||"")}</span><b>${esc(ft.h)}</b>${ft.when?`<span class="ft-when">${inl(ft.when)}</span>`:""}${(()=>{if(!ft.countdownTo)return "";const t=new Date(ft.countdownTo+"T00:00:00"),n=new Date(new Date().toDateString()),dd=Math.round((t-n)/864e5);return dd>1?`<span class="ft-count">Only ${dd} days to go!</span>`:dd===1?`<span class="ft-count">Tomorrow!</span>`:dd===0?`<span class="ft-count">Today!</span>`:""})()}</div><div class="ft-body">
     ${ft.intro?`<p>${inl(ft.intro)}</p>`:""}${ft.how?`<h4>How it works</h4><ol class="ft-how">${ft.how.map(x=>`<li>${inl(x)}</li>`).join("")}</ol>`:""}
@@ -552,8 +616,9 @@ function issueText(is){
   const L=[is.kicker.toUpperCase(),plain(is.title),""];
   is.intro.forEach(p=>L.push(plain(typeof p==="object"?(p.hype||p.alert):p),""));
   if(is.results){const R=is.results;L.push((R.title||"Swim-A-Thon Results").toUpperCase());if(R.totalYards)L.push("Team total: "+Number(R.totalYards).toLocaleString()+" yards (about "+(R.totalYards/1760).toFixed(1)+" miles)");if(R.overall)L.push("Overall winner: "+plain(R.overall.name)+" – "+plain(R.overall.distance));(R.boards||[]).forEach(B=>{L.push(B.title.toUpperCase()+(B.big?": "+B.big:""));B.rows.forEach(r=>L.push("  "+r.place+". "+r.name+(r.tie?" (tie)":"")+" – "+r.val))});(R.teams||[]).forEach(t=>L.push(plain(String(t.place))+". "+plain(t.name)+" – "+plain(t.distance)));(R.groups||[]).forEach(g=>L.push(plain(g.group)+": "+plain(g.winner)+" – "+plain(g.distance)));L.push("")}
+  if(is.scoreboard){L.push((is.scoreboard.title||"Scoreboard").toUpperCase());is.scoreboard.meets.forEach(m=>{L.push(m.name);(m.rows||[]).forEach(r=>L.push(`   ${plain(r.who)}: ${r.score} (${r.res})`));if(m.champ)L.push("   "+plain(m.champ)+(m.champSub?" – "+plain(m.champSub):""))});L.push("")}
   if(is.stats.length){is.stats.forEach(s=>L.push(`• ${s.n} – ${plain(s.l)}`));L.push("")}
-  is.sections.forEach(s=>{L.push(s.h.toUpperCase());s.body.forEach(p=>{if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
+  is.sections.forEach(s=>{L.push(s.h.toUpperCase());const _f=p=>typeof p==="object"&&p.collapse?p.items:[p];s.body.flatMap(_f).forEach(p=>{if(typeof p==="object"&&p.chips){L.push(p.chips.map(c=>c.t+(c.n?" ("+c.n+")":"")).join(", "),"");return}if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
   if(is.surveyCorner){const sc=is.surveyCorner;L.push((sc.title||"Survey Corner").toUpperCase());if(sc.intro)L.push(plain(sc.intro));(sc.blocks||[]).forEach(b=>{L.push(b.h+": "+b.items.map(x=>(x.t||x)+(x.n>1?" ×"+x.n:"")).join(", "));if(b.answer)L.push(plain(b.answer))});if(sc.tip){L.push(sc.tip.h.toUpperCase()+(sc.tip.stat?" ("+sc.tip.stat+" "+plain(sc.tip.statLabel)+")":""));sc.tip.body.forEach(p=>L.push(plain(p)));(sc.tip.list||[]).forEach(p=>L.push("• "+plain(p)))}L.push("")}
   if(is.shoutGroups){L.push("SHOUT-OUTS");is.shoutGroups.forEach(g=>{L.push(g.label);L.push("   "+g.names.join(", "))});L.push("")}
   if(is.shouts.length){L.push((is.shoutTitle||"Shout-outs").toUpperCase());is.shouts.forEach(s=>L.push(`• ${plain(s.who)} – ${plain(s.why)}`));L.push("")}
@@ -763,14 +828,15 @@ function route(){
   document.getElementById("tab-season").setAttribute("aria-current",season);
   document.getElementById("tab-workers").setAttribute("aria-current",workers);
   document.getElementById("tab-issue").setAttribute("aria-current",!guide&&!season&&!workers&&!leaf&&!sat);
-  if(sat){view.innerHTML=(NL.swimathon&&(PREVIEW||NL.swimathon.public))?renderSwimathon():`<div class="issue-head"><h2>Results coming soon</h2></div>`;return}
+  delete view.dataset.issueTheme;if(sat){view.innerHTML=(NL.swimathon&&(PREVIEW||NL.swimathon.public))?renderSwimathon():`<div class="issue-head"><h2>Results coming soon</h2></div>`;return}
   if(leaf&&!NL.leafRaking){location.replace("#");return}
-  if(leaf){view.innerHTML=renderLeaf();return}
-  if(workers){WK.msg=null;if(WK.jobs&&!WK.error)paintWorkers();else loadJobs();return}
-  if(guide){view.innerHTML=GUIDE;return}
-  if(season){view.innerHTML=renderSeason();return}
+  delete view.dataset.issueTheme;if(leaf){view.innerHTML=renderLeaf();return}
+  delete view.dataset.issueTheme;if(workers){WK.msg=null;if(WK.jobs&&!WK.error)paintWorkers();else loadJobs();return}
+  delete view.dataset.issueTheme;if(guide){view.innerHTML=GUIDE;return}
+  delete view.dataset.issueTheme;if(season){view.innerHTML=renderSeason();return}
   const is=ISSUES.find(x=>"issue-"+x.id===h)||ISSUES[0];
   pick.value=is.id;
+  if(is.theme)view.dataset.issueTheme=is.theme;else delete view.dataset.issueTheme;
   view.innerHTML=renderIssue(is);
   document.getElementById("copy-btn").addEventListener("click",()=>{
     const txt=issueText(is), area=document.getElementById("copy-area"), msg=document.getElementById("copy-msg");

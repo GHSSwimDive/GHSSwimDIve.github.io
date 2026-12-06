@@ -164,123 +164,201 @@ window.NEWSLETTER = {
   {
    "id": "2026-12-07",
    "season": "2026-27",
+   "theme": "ice",
    "kicker": "Week of Dec 7, 2026",
-   "title": "Three Meets in Five Days!",
+   "title": "RedHawk Invite Champions!",
    "draft": "Hidden until Coach Rupp publishes it.",
+   "intro": [
+    {
+     "hype": "🏆 **RedHawk Invite CHAMPIONS!** 1st of 11 teams with **734 points**!"
+    },
+    "Three meets in five days, **75 time drops** and a home-pool title to finish the week. Here's the quick version."
+   ],
+   "scoreboard": {
+    "title": "Scoreboard",
+    "meets": [
+     {
+      "name": "Tue, Dec 1 · @ Concord (NLC)",
+      "rows": [
+       {
+        "who": "Girls vs. Concord",
+        "score": "72–113",
+        "res": "L"
+       },
+       {
+        "who": "Boys vs. Concord",
+        "score": "81–102",
+        "res": "L"
+       }
+      ]
+     },
+     {
+      "name": "Thu, Dec 3 · Northridge & Plymouth (NLC)",
+      "rows": [
+       {
+        "who": "Girls vs. Plymouth",
+        "score": "98–88",
+        "res": "W"
+       },
+       {
+        "who": "Girls vs. Northridge",
+        "score": "63–122",
+        "res": "L"
+       },
+       {
+        "who": "Boys vs. Plymouth",
+        "score": "126–49",
+        "res": "W"
+       },
+       {
+        "who": "Boys vs. Northridge",
+        "score": "88–88",
+        "res": "T",
+        "sub": "Tied, down to the last relay!"
+       }
+      ]
+     },
+     {
+      "name": "Sat, Dec 5 · RedHawk Invite (home)",
+      "champ": "1st of 11 teams · 734 pts",
+      "champSub": "South Bend Adams 2nd (528), NorthWood 3rd (390)"
+     }
+    ],
+    "links": "Full results: [Concord](https://ghsswimdive.github.io/results/2026-12-01-concord.pdf) · [Northridge & Plymouth](https://ghsswimdive.github.io/results/2026-12-03-northridge-plymouth.pdf) · [Invite team scores](https://ghsswimdive.github.io/results/2026-12-05-redhawk-invite-team-scores.pdf)"
+   },
    "stats": [
     {
      "n": "75",
-     "l": "Swims faster than earlier this season"
+     "l": "Time drops"
     },
     {
      "n": "29",
      "l": "Athletes who dropped time"
-    },
-    {
-     "n": "3",
-     "l": "Meets in 5 days"
-    },
-    {
-     "n": "2",
-     "l": "Relay wins at the RedHawk Invite"
     }
    ],
    "shouts": [],
    "callouts": [],
    "links": [],
-   "intro": [
-    {
-     "hype": "🔥 Three meets in five days, and **29 athletes dropped time!**"
-    },
-    "Concord on Tuesday, Northridge & Plymouth on Thursday, and our own **RedHawk Invite** on Saturday. That's a lot of racing in one week, and this team kept getting faster.",
-    {
-     "alert": "📅 Two meets this week: **Thursday @ Mishawaka** and **Saturday at home vs. Warsaw**."
-    }
-   ],
    "sections": [
     {
-     "h": "Meet recap",
+     "h": "Highlights",
      "body": [
-      "**Tuesday @ Concord (NLC):** **AJ** won the 100 breast, **Liam** won the 100 free and **Angel** won the 100 fly. In diving, **Renee** took 1st (188.25) and **Selah** 2nd (174.25).",
-      "**Thursday · Northridge & Plymouth (NLC, at Plymouth):** **JP** (500 free), **Luvan** (100 back) and **Liam** (100 breast) won their events against both teams. The boys' 400 free relay of **Luvan, Christian, Liam and JP** also beat both teams in **3:35.63**, almost **7 seconds faster** than Tuesday.",
-      "**Saturday · RedHawk Invite (home):** **Milo** won the 200 free, and **JP** won the 200 IM and the 100 breast. Two relays took 1st: the **800 free relay** (Natalie, Christian, Lauren, Milo) and the **600 free relay** (Evy, Milo, Lauren, JP, Morgan, Christian). In diving, **Renee** placed 2nd and **Selah** 3rd, and **Alec** and **Caleb** tied for 2nd in the 50 back.",
-      "**Thank you to every parent who timed, worked concessions or ran the computers on Saturday.** Hosting an invite takes a crowd, and you made it happen!"
+      {
+       "h": "Big moments",
+       "tone": "teal",
+       "list": [
+        "The boys' 400 free relay (**Luvan, Christian, Liam, JP**) beat both teams Thursday in **3:35.63**, almost 7 seconds faster than Tuesday.",
+        "**JP** won the 200 IM and 100 breast at the Invite, and **Milo** won the 200 free.",
+        "Our **800 free** and **600 free relays** both won at the Invite.",
+        "**Renee** won diving at Concord, and she and **Selah** went 2–3 at the Invite."
+       ]
+      }
      ]
     },
     {
      "h": "Who dropped time",
      "body": [
-      "**75 swims were faster than anything that athlete had gone earlier this season!** Biggest drops: **Val** took **15.14 seconds** off his 100 back, **Ciarán** dropped **6.68** in the 100 free, **Alec** dropped **6.66** in the 100 fly, and **Christian** dropped **6.19** in the 500 free.",
+      "Biggest drops: **Val** −15.14 in the 100 back, **Ciarán** −6.68 in the 100 free, **Alec** −6.66 in the 100 fly and **Christian** −6.19 in the 500 free. Most drops this week:",
       {
-       "h": "Tuesday @ Concord",
-       "list": [
-        "**AJ** · 100 breast 1:09.66 (−0.50), 200 IM 2:24.95 (−2.60)",
-        "**Angel** · 100 fly 59.73 (−2.17), 50 free 26.00 (−0.81)",
-        "**Ava** · 100 back 1:14.28 (−2.19)",
-        "**Caleb** · 100 back 1:15.55 (−1.87), 50 free (relay lead-off) 27.47 (−0.40)",
-        "**Christian** · 200 free 2:00.67 (−2.48), 500 free 5:53.94 (−6.19)",
-        "**Ciarán** · 100 free 1:14.65 (−6.68), 50 free 32.82 (−0.22)",
-        "**Evy** · 100 breast 1:25.44 (−0.52)",
-        "**JP** · 100 breast 1:12.03 (−0.93), 200 IM 2:10.62 (−3.65), 50 back (relay lead-off) 28.41 (−0.01)",
-        "**Jasmine** · 100 free 1:22.98 (−1.12), 50 free 34.48 (−0.79)",
-        "**Kellan** · 200 free 2:10.66 (−0.31), 500 free 6:03.97 (−1.85)",
-        "**Lauren** · 200 IM 2:28.39 (−2.68), 500 free 5:43.40 (−2.05)",
-        "**Liam** · 100 free 52.54 (−1.47), 50 free (relay lead-off) 24.23 (−0.98)",
-        "**Luvan** · 100 back 1:05.70 (−0.34), 100 fly 1:00.48 (−0.24)",
-        "**Mauro** · 100 free 1:01.48 (−0.29)",
-        "**Megan** · 100 back 1:13.47 (−0.48)",
-        "**Miles** · 200 IM 3:44.00 (−5.45)",
-        "**Milo** · 500 free 5:43.17 (−2.64)",
-        "**Morgan** · 100 free 1:00.70 (−0.27), 200 IM 2:28.69 (−4.32), 50 free (relay lead-off) 28.15 (−0.14)",
-        "**Naomi** · 100 free 1:07.25 (−0.55), 200 free 2:30.25 (−3.12)",
-        "**Natalie** · 50 free 29.32 (−0.03)",
-        "**Santi** · 100 back 1:11.42 (−0.53), 100 free 57.93 (−1.22), 50 back (relay lead-off) 32.72 (−0.65)",
-        "**Solomon** · 100 free 1:12.33 (−0.11)",
-        "**Sophie** · 100 breast 1:27.87 (−0.57)",
-        "**Val** · 100 back 2:00.70 (−15.14), 50 free 33.57 (−3.38)"
-       ],
-       "tone": "blue"
+       "chips": [
+        {
+         "t": "Luvan",
+         "n": 6
+        },
+        {
+         "t": "Jasmine",
+         "n": 5
+        },
+        {
+         "t": "Naomi",
+         "n": 5
+        },
+        {
+         "t": "JP",
+         "n": 4
+        },
+        {
+         "t": "Morgan",
+         "n": 4
+        }
+       ]
       },
       {
-       "h": "Thursday · Northridge & Plymouth",
-       "list": [
-        "**AJ** · 200 IM 2:23.98 (−0.97)",
-        "**Alec** · 100 fly 1:07.62 (−6.66)",
-        "**Angel** · 50 free 25.66 (−0.34)",
-        "**Caleb** · 100 back 1:12.44 (−3.11)",
-        "**Ciarán** · 50 free (relay lead-off) 32.18 (−0.64)",
-        "**Frida** · 200 free 2:51.64 (−1.61), 500 free 7:50.30 (−5.79) *",
-        "**Jasmine** · 100 free 1:20.14 (−2.84), 50 free 33.41 (−1.07)",
-        "**Luvan** · 100 back 1:05.38 (−0.32), 100 free (relay lead-off) 54.34 (−0.53), 200 IM 2:21.97 (−1.53)",
-        "**Mauro** · 100 free 1:00.79 (−0.69)",
-        "**Megan** · 100 back 1:11.76 (−1.71)",
-        "**Melany** · 50 free 46.33 (−1.10)",
-        "**Milo** · 500 free 5:42.34 (−0.83)",
-        "**Naomi** · 200 IM 2:59.63 (−5.35)",
-        "**Sophie** · 100 free (relay lead-off) 1:11.55 (−1.46)",
-        "**Val** · 50 free 33.04 (−0.53)"
-       ],
-       "tone": "blue",
-       "foot": "* **Frida's** official result shows 8:07.49 because one turn didn't register on the touchpad, so the clock kept running. Her real time was **7:50.30**, another big drop!"
-      },
-      {
-       "h": "Saturday · RedHawk Invite",
-       "list": [
-        "**JP** · 100 breast 1:11.32 (−0.71)",
-        "**Jasmine** · 50 back 48.94 (−1.07)",
-        "**Julian D.** · 100 breast 1:37.74 (−1.89)",
-        "**Lauren** · 200 free 2:07.15 (−0.41)",
-        "**Luvan** · 100 back 1:03.92 (−1.46)",
-        "**Mauro** · 100 free 59.32 (−1.47)",
-        "**Milo** · 200 free 2:02.49 (−0.95)",
-        "**Morgan** · 100 back 1:11.48 (−0.56)",
-        "**Naomi** · 200 free 2:28.03 (−2.22), 200 IM 2:58.00 (−1.63)",
-        "**Natalie** · 200 free (relay lead-off) 2:30.93 (−1.33)",
-        "**Sophie** · 100 free 1:07.91 (−3.64)",
-        "**Yareck** · 100 fly 1:16.80 (−2.86), 50 free 28.29 (−0.60)"
-       ],
-       "tone": "blue",
-       "foot": "Lots of athletes also swam **brand-new events** at the Invite, like the 50 fly, 50 back and 50 breast."
+       "collapse": "See all 75 time drops",
+       "items": [
+        {
+         "h": "Tuesday @ Concord",
+         "list": [
+          "**AJ** · 100 breast 1:09.66 (−0.50), 200 IM 2:24.95 (−2.60)",
+          "**Angel** · 100 fly 59.73 (−2.17), 50 free 26.00 (−0.81)",
+          "**Ava** · 100 back 1:14.28 (−2.19)",
+          "**Caleb** · 100 back 1:15.55 (−1.87), 50 free (relay lead-off) 27.47 (−0.40)",
+          "**Christian** · 200 free 2:00.67 (−2.48), 500 free 5:53.94 (−6.19)",
+          "**Ciarán** · 100 free 1:14.65 (−6.68), 50 free 32.82 (−0.22)",
+          "**Evy** · 100 breast 1:25.44 (−0.52)",
+          "**JP** · 100 breast 1:12.03 (−0.93), 200 IM 2:10.62 (−3.65), 50 back (relay lead-off) 28.41 (−0.01)",
+          "**Jasmine** · 100 free 1:22.98 (−1.12), 50 free 34.48 (−0.79)",
+          "**Kellan** · 200 free 2:10.66 (−0.31), 500 free 6:03.97 (−1.85)",
+          "**Lauren** · 200 IM 2:28.39 (−2.68), 500 free 5:43.40 (−2.05)",
+          "**Liam** · 100 free 52.54 (−1.47), 50 free (relay lead-off) 24.23 (−0.98)",
+          "**Luvan** · 100 back 1:05.70 (−0.34), 100 fly 1:00.48 (−0.24)",
+          "**Mauro** · 100 free 1:01.48 (−0.29)",
+          "**Megan** · 100 back 1:13.47 (−0.48)",
+          "**Miles** · 200 IM 3:44.00 (−5.45)",
+          "**Milo** · 500 free 5:43.17 (−2.64)",
+          "**Morgan** · 100 free 1:00.70 (−0.27), 200 IM 2:28.69 (−4.32), 50 free (relay lead-off) 28.15 (−0.14)",
+          "**Naomi** · 100 free 1:07.25 (−0.55), 200 free 2:30.25 (−3.12)",
+          "**Natalie** · 50 free 29.32 (−0.03)",
+          "**Santi** · 100 back 1:11.42 (−0.53), 100 free 57.93 (−1.22), 50 back (relay lead-off) 32.72 (−0.65)",
+          "**Solomon** · 100 free 1:12.33 (−0.11)",
+          "**Sophie** · 100 breast 1:27.87 (−0.57)",
+          "**Val** · 100 back 2:00.70 (−15.14), 50 free 33.57 (−3.38)"
+         ],
+         "tone": "teal"
+        },
+        {
+         "h": "Thursday · Northridge & Plymouth",
+         "list": [
+          "**AJ** · 200 IM 2:23.98 (−0.97)",
+          "**Alec** · 100 fly 1:07.62 (−6.66)",
+          "**Angel** · 50 free 25.66 (−0.34)",
+          "**Caleb** · 100 back 1:12.44 (−3.11)",
+          "**Ciarán** · 50 free (relay lead-off) 32.18 (−0.64)",
+          "**Frida** · 200 free 2:51.64 (−1.61), 500 free 7:50.30 (−5.79) *",
+          "**Jasmine** · 100 free 1:20.14 (−2.84), 50 free 33.41 (−1.07)",
+          "**Luvan** · 100 back 1:05.38 (−0.32), 100 free (relay lead-off) 54.34 (−0.53), 200 IM 2:21.97 (−1.53)",
+          "**Mauro** · 100 free 1:00.79 (−0.69)",
+          "**Megan** · 100 back 1:11.76 (−1.71)",
+          "**Melany** · 50 free 46.33 (−1.10)",
+          "**Milo** · 500 free 5:42.34 (−0.83)",
+          "**Naomi** · 200 IM 2:59.63 (−5.35)",
+          "**Sophie** · 100 free (relay lead-off) 1:11.55 (−1.46)",
+          "**Val** · 50 free 33.04 (−0.53)"
+         ],
+         "tone": "teal",
+         "foot": "* **Frida's** official result shows 8:07.49 because one turn didn't register on the touchpad, so the clock kept running. Her real time was **7:50.30**, another big drop!"
+        },
+        {
+         "h": "Saturday · RedHawk Invite",
+         "list": [
+          "**JP** · 100 breast 1:11.32 (−0.71)",
+          "**Jasmine** · 50 back 48.94 (−1.07)",
+          "**Julian D.** · 100 breast 1:37.74 (−1.89)",
+          "**Lauren** · 200 free 2:07.15 (−0.41)",
+          "**Luvan** · 100 back 1:03.92 (−1.46)",
+          "**Mauro** · 100 free 59.32 (−1.47)",
+          "**Milo** · 200 free 2:02.49 (−0.95)",
+          "**Morgan** · 100 back 1:11.48 (−0.56)",
+          "**Naomi** · 200 free 2:28.03 (−2.22), 200 IM 2:58.00 (−1.63)",
+          "**Natalie** · 200 free (relay lead-off) 2:30.93 (−1.33)",
+          "**Sophie** · 100 free 1:07.91 (−3.64)",
+          "**Yareck** · 100 fly 1:16.80 (−2.86), 50 free 28.29 (−0.60)"
+         ],
+         "tone": "teal",
+         "foot": "Lots of athletes also swam **brand-new events** at the Invite, like the 50 fly, 50 back and 50 breast."
+        },
+        "Drops compare each swim to that athlete's fastest earlier time this season."
+       ]
       }
      ]
     },
@@ -288,12 +366,130 @@ window.NEWSLETTER = {
      "h": "This week: two meets",
      "style": "hot",
      "body": [
-      "**Thursday, Dec 10 @ Mishawaka · 6:00 PM.**",
-      "**Saturday, Dec 12 · vs. Warsaw (home) · 9:00 AM.**",
-      "**Parents:** we'll need **timers and concession stand helpers** for Saturday. Sign up on the **Meet Workers** tab. Workers get in free, and no experience is needed for timing."
+      "**Thursday, Dec 10 @ Mishawaka · 6:00 PM.** Same bus times as Plymouth: swimmers meet **inside the Interra Gym doors by 3:45 PM** and the bus leaves GHS at **4:00**. Divers leave at **3:20 PM** from outside the athletic office.",
+      "**Saturday, Dec 12 · vs. Warsaw (home).** Athletes arrive by **8:15 AM** to help set up and warm up. **Diving starts at 9:30 AM.**",
+      "**Parents:** sign up to time or work concessions Saturday on the **Meet Workers** tab. No experience needed!"
      ]
     }
    ],
+   "surveyCorner": {
+    "title": "Survey Corner",
+    "blocks": [
+     {
+      "h": "Teammate shout-outs",
+      "items": [
+       {
+        "t": "Lauren",
+        "n": 4
+       },
+       {
+        "t": "Naomi",
+        "n": 4
+       },
+       {
+        "t": "Christian",
+        "n": 3
+       },
+       {
+        "t": "Angel",
+        "n": 3
+       },
+       {
+        "t": "Luvan",
+        "n": 2
+       },
+       {
+        "t": "Kellan",
+        "n": 2
+       },
+       {
+        "t": "Susanna",
+        "n": 2
+       },
+       {
+        "t": "Melany",
+        "n": 2
+       },
+       {
+        "t": "Frida",
+        "n": 2
+       },
+       {
+        "t": "Selah",
+        "n": 2
+       },
+       {
+        "t": "Solomon",
+        "n": 2
+       },
+       {
+        "t": "Val",
+        "n": 2
+       },
+       "Liam",
+       "Santi",
+       "Julian U-A",
+       "AJ",
+       "Milo",
+       "Mauro",
+       "Ava",
+       "Jessica",
+       "Andria",
+       "Natalie",
+       "Renee",
+       "Caleb"
+      ],
+      "answer": "**Lauren** for staying positive and always looking to improve, **Naomi** for an AMAZING first 200 IM, **Christian** for the 200 free, 500 free and 400 free relay in one day, and **Angel** for cheering everyone on. Way to lift each other up!"
+     },
+     {
+      "h": "Weirdly true: Michael Phelps's arm span is...",
+      "items": [
+       {
+        "t": "6'7\"",
+        "n": 14
+       },
+       {
+        "t": "6'4\" (his height)",
+        "n": 10
+       },
+       {
+        "t": "7'2\"",
+        "n": 6
+       },
+       {
+        "t": "6'1\"",
+        "n": 3
+       }
+      ],
+      "answer": "**6'7\"!** That's 3 inches longer than he is tall. 14 of you got it right."
+     },
+     {
+      "h": "#1 recovery move between meets",
+      "items": [
+       {
+        "t": "Sleep",
+        "n": 11
+       },
+       {
+        "t": "Eating & drinking enough",
+        "n": 8
+       },
+       {
+        "t": "Homework done early",
+        "n": 6
+       },
+       {
+        "t": "Stretching / rolling out",
+        "n": 4
+       },
+       {
+        "t": "Phone off at night",
+        "n": 2
+       }
+      ]
+     }
+    ]
+   },
    "schedule": [
     {
      "dow": "Mon",
@@ -348,9 +544,21 @@ window.NEWSLETTER = {
        "tag": "weights"
       },
       {
+       "time": "3:20 PM",
+       "what": "Divers leave for Mishawaka",
+       "where": "Outside the athletic office",
+       "tag": "event"
+      },
+      {
+       "time": "3:45 PM",
+       "what": "Swimmers meet · bus leaves 4:00",
+       "where": "Inside the Interra Gym doors",
+       "tag": "event"
+      },
+      {
        "time": "6:00 PM",
        "what": "Meet @ Mishawaka",
-       "where": "Bus times coming soon",
+       "where": "Bus returns to GHS",
        "tag": "event"
       }
      ]
@@ -378,8 +586,14 @@ window.NEWSLETTER = {
      "date": "Dec 12",
      "items": [
       {
-       "time": "9:00 AM",
-       "what": "Meet vs. Warsaw (home)",
+       "time": "8:15 AM",
+       "what": "Athletes arrive: set up & warm up",
+       "where": "GCS Aquatic Center",
+       "tag": "event"
+      },
+      {
+       "time": "9:30 AM",
+       "what": "Meet vs. Warsaw (home) · diving first",
        "where": "GCS Aquatic Center",
        "tag": "event"
       }
@@ -389,7 +603,7 @@ window.NEWSLETTER = {
    "survey": [
     {
      "label": "Athlete Survey",
-     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc2_dsegA-yGNCELVGReGm3awXHFkTacmO3gj82HcAslyJZHg/viewform"
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhEp1gNlfXAAeeWI6ZNfrSvX0Ikk444p1Gj-wcYa1r-ON5XQ/viewform"
     }
    ]
   },
@@ -1910,8 +2124,9 @@ window.NEWSLETTER = {
    },
    {
     "d": "2026-12-12",
-    "t": "9:00 AM",
+    "t": "9:30 AM",
     "n": "vs. Warsaw",
+    "s": "Diving first · athletes arrive by 8:15 AM",
     "tag": "home"
    },
    {
