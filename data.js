@@ -215,7 +215,7 @@ window.NEWSLETTER = {
      {
       "name": "Sat, Dec 5 · RedHawk Invite (home)",
       "champ": "1st of 11 teams · 734 pts",
-      "champSub": "Boys 1st (282), girls 2nd (134) · South Bend Adams 2nd overall, NorthWood 3rd"
+      "champSub": "South Bend Adams 2nd (528) · NorthWood 3rd (390)"
      }
     ],
     "links": "Full results: [Concord](https://ghsswimdive.github.io/results/2026-12-01-concord.pdf) · [Northridge & Plymouth](https://ghsswimdive.github.io/results/2026-12-03-northridge-plymouth.pdf) · [RedHawk Invite](https://ghsswimdive.github.io/results/2026-12-05-redhawk-invite.pdf)",
@@ -365,8 +365,9 @@ window.NEWSLETTER = {
      "h": "This week: two meets",
      "style": "hot",
      "body": [
-      "**Thursday, Dec 10 @ Mishawaka · 6:00 PM.** Same bus times as Plymouth: swimmers meet **inside the Interra Gym doors by 3:45 PM** and the bus leaves GHS at **4:00**. Divers leave at **3:20 PM** from outside the athletic office.",
-      "**Saturday, Dec 12 · vs. Warsaw (home).** Athletes arrive by **8:15 AM** to help set up and warm up. **Diving starts at 9:30 AM.**",
+      "**Thursday, Dec 10 @ Mishawaka High School · diving starts 5:00 PM.** Swimming starts after the warm-up that follows diving. We're back to the regular conference meet schedule, so the night will run a lot like Concord.",
+      "**Bus times:** swimmers meet **inside the Interra Gym doors by 3:45 PM** and the bus leaves GHS at **4:00**. Divers leave at **3:20 PM** from outside the athletic office.",
+      "**Saturday, Dec 12 · vs. Warsaw (home).** This will be a tough meet and a chance to test our progress. Athletes arrive by **8:15 AM** to help set up and warm up. **Diving starts at 9:30 AM.**",
       "**Parents:** sign up to time or work concessions Saturday on the **Meet Workers** tab. No experience needed!"
      ]
     }
@@ -555,9 +556,9 @@ window.NEWSLETTER = {
        "tag": "event"
       },
       {
-       "time": "6:00 PM",
-       "what": "Meet @ Mishawaka",
-       "where": "Bus returns to GHS",
+       "time": "5:00 PM",
+       "what": "Meet @ Mishawaka High School · diving first",
+       "where": "Swimming after warm-up · bus returns to GHS",
        "tag": "event"
       }
      ]
@@ -611,7 +612,9 @@ window.NEWSLETTER = {
      "style": "thanks",
      "body": [
       "**Congratulations for making it through a difficult, busy, long, tiring week!** It's one of the hardest weeks of the season. There are so many things going on, and we had two majorly competitive meets alongside a larger invite with multiple moving parts.",
-      "**Thank you, athletes,** for sticking through and racing as we went throughout the week. I know it's not easy. We asked a lot of you this week and you came through. I'm proud of you, your efforts and what you were able to accomplish this week. **Great job!**"
+      "**Thank you, athletes,** for sticking through and racing as we went throughout the week. I know it's not easy. We asked a lot of you this week and you came through. I'm proud of you, your efforts and what you were able to accomplish this week. **Great job!**",
+      "**Parents:** I can't thank you enough for your support at the meets, whether it's driving to away meets and supporting from the stands, helping at home meets, or just being there for the kids. We couldn't do this without you.",
+      "Saturday's invite is a bit different because we're limited in the number of athletes we're allowed to enter. Those who weren't able to swim did just as much for the team (or more) than those in the water by helping with timing and concessions. **Thank you so much!**"
      ]
     }
    ]
@@ -2127,8 +2130,9 @@ window.NEWSLETTER = {
    },
    {
     "d": "2026-12-10",
-    "t": "6:00 PM",
+    "t": "5:00 PM",
     "n": "@ Mishawaka",
+    "s": "Diving first · at Mishawaka High School",
     "tag": "away"
    },
    {
