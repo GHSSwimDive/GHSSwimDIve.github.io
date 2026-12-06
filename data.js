@@ -279,8 +279,7 @@ window.NEWSLETTER = {
         "**Caleb** · 100 back 1:17.42 → 1:12.44 in one week (**−4.98**)",
         "**Lauren** · 200 IM 2:31.07 → 2:28.39 (**−2.68**)",
         "**Alec** · 100 fly 1:09.93 → 1:07.62 (**−2.31**)"
-       ],
-       "foot": "* **Frida's** official result shows 8:07.49 because one turn didn't register on the touchpad. Her real time was **7:50.30**!"
+       ]
       },
       {
        "collapse": "See every time drop by meet (75)",
@@ -370,77 +369,47 @@ window.NEWSLETTER = {
       "**Saturday, Dec 12 · vs. Warsaw (home).** This will be a tough meet and a chance to test our progress. Athletes arrive by **8:15 AM** to help set up and warm up. **Diving starts at 9:30 AM.**",
       "**Parents:** sign up to time or work concessions Saturday on the **Meet Workers** tab. No experience needed!"
      ]
+    },
+    {
+     "h": "Teammate shout-outs",
+     "body": [
+      {
+       "h": "🙌 Your teammates noticed!",
+       "tone": "red",
+       "list": [
+        "**Lauren** ×4 · staying positive and keeping morale up, swimming a great 500 even after her counter got mixed up, and always wanting to learn how to improve",
+        "**Naomi** ×4 · being super supportive, an AMAZING first 200 IM, and already looking speedy in her first year",
+        "**Christian** ×3 · the 200 free, 500 free and 400 free relay in the same day, always cheering for everyone, and being a great teammate",
+        "**Angel** ×3 · always cheering everyone on, an amazing fly, and being the #1 supporter who keeps teammates going",
+        "**Luvan** ×2 · always working hard, staying positive and pushing teammates to swim faster",
+        "**Kellan** ×2 · doing so well in the 500 so quickly",
+        "**Susanna** ×2 · comforting a teammate after a missed event, and hosting Friendsgiving",
+        "**Melany** ×2 · being super sweet and dependable, and doing great as a new swimmer",
+        "**Frida** ×2 · working hard with a positive attitude and pushing through the 500 as a freshman",
+        "**Selah** ×2 · being a big supporter all along and encouraging her fellow divers",
+        "**Solomon** ×2 · being a great teammate with a lot of potential, and his first two meets",
+        "**Val** ×2 · his first backstroke race and his first two meets",
+        "**Liam** · always being willing to help teammates",
+        "**Santi** · helping a teammate with his dolphin kick",
+        "**Julian U-A** · always congratulating people, cheering everyone on and giving helpful feedback",
+        "**AJ** · always cheering for everyone",
+        "**Mauro** · great team spirit, and being inclusive and kind to everyone",
+        "**Ava** · always staying positive and being nice to everyone",
+        "**Jessica** · being very positive",
+        "**Andria** · encouraging her fellow divers",
+        "**Renee** · her dives looking crispy at South Bend Riley",
+        "**Natalie** · a PR in the 50 free at the first meet",
+        "**Milo** · being awesome",
+        "**Caleb** · doing well"
+       ],
+       "foot": "From last week's athlete survey. ×2 means two teammates gave that shout-out."
+      }
+     ]
     }
    ],
    "surveyCorner": {
     "title": "Survey Corner",
     "blocks": [
-     {
-      "h": "Teammate shout-outs",
-      "items": [
-       {
-        "t": "Lauren",
-        "n": 4
-       },
-       {
-        "t": "Naomi",
-        "n": 4
-       },
-       {
-        "t": "Christian",
-        "n": 3
-       },
-       {
-        "t": "Angel",
-        "n": 3
-       },
-       {
-        "t": "Luvan",
-        "n": 2
-       },
-       {
-        "t": "Kellan",
-        "n": 2
-       },
-       {
-        "t": "Susanna",
-        "n": 2
-       },
-       {
-        "t": "Melany",
-        "n": 2
-       },
-       {
-        "t": "Frida",
-        "n": 2
-       },
-       {
-        "t": "Selah",
-        "n": 2
-       },
-       {
-        "t": "Solomon",
-        "n": 2
-       },
-       {
-        "t": "Val",
-        "n": 2
-       },
-       "Liam",
-       "Santi",
-       "Julian U-A",
-       "AJ",
-       "Milo",
-       "Mauro",
-       "Ava",
-       "Jessica",
-       "Andria",
-       "Natalie",
-       "Renee",
-       "Caleb"
-      ],
-      "answer": "**Lauren** for staying positive and always looking to improve, **Naomi** for an AMAZING first 200 IM, **Christian** for the 200 free, 500 free and 400 free relay in one day, and **Angel** for cheering everyone on. Way to lift each other up!"
-     },
      {
       "h": "Weirdly true: Michael Phelps's arm span is...",
       "items": [
