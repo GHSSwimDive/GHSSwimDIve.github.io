@@ -365,7 +365,7 @@ window.NEWSLETTER = {
      "style": "hot",
      "body": [
       "**Thursday, Dec 10 @ Mishawaka High School · diving starts 5:00 PM.** Swimming starts after the warm-up that follows diving. We're back to the regular conference meet schedule, so the night will run a lot like Concord.",
-      "**Bus times:** swimmers, bring a **snack from home**. After school you can sit in the **cafeteria** to eat your snack or work on homework. The bus will be at the **Interra Gym doors at 4:15 PM**. Divers leave at **3:20 PM** from outside the athletic office.",
+      "**Bus times:** swimmers, bring a **snack from home**. After school you can sit in the **cafeteria** to eat your snack or work on homework. Be at the **Interra Gym doors before 4:10 PM**; the bus will be there at **4:15 PM**. **Divers** leave at **3:20 PM** from outside the athletic office, since they need to be at Mishawaka by **4:00 PM**.",
       "**Saturday, Dec 12 · vs. Warsaw (home).** This will be a tough meet and a chance to test our progress. Athletes arrive by **8:15 AM** to help set up and warm up. **Diving starts at 9:30 AM.**",
       "**Parents:** sign up to time or work concessions Saturday on the **Meet Workers** tab. No experience needed!"
      ]
@@ -515,13 +515,13 @@ window.NEWSLETTER = {
       {
        "time": "3:20 PM",
        "what": "Divers leave for Mishawaka",
-       "where": "Outside the athletic office",
+       "where": "Outside the athletic office · at Mishawaka by 4:00",
        "tag": "event"
       },
       {
-       "time": "4:15 PM",
-       "what": "Swimmers: bus leaves for Mishawaka",
-       "where": "Interra Gym doors · snack & homework in the cafeteria before",
+       "time": "4:10 PM",
+       "what": "Swimmers at the Interra Gym doors · bus at 4:15",
+       "where": "Snack & homework in the cafeteria before",
        "tag": "event"
       },
       {
