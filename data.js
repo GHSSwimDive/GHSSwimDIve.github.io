@@ -167,7 +167,6 @@ window.NEWSLETTER = {
    "theme": "ice",
    "kicker": "Week of Dec 7, 2026",
    "title": "RedHawk Invite Champions!",
-   "draft": "Hidden until Coach Rupp publishes it.",
    "intro": [],
    "scoreboard": {
     "title": "Scoreboard",
