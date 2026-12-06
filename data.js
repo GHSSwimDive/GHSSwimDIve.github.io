@@ -168,12 +168,7 @@ window.NEWSLETTER = {
    "kicker": "Week of Dec 7, 2026",
    "title": "RedHawk Invite Champions!",
    "draft": "Hidden until Coach Rupp publishes it.",
-   "intro": [
-    {
-     "hype": "🏆 **RedHawk Invite CHAMPIONS!** 1st of 11 teams with **734 points**!"
-    },
-    "Three meets in five days, **75 time drops** and a home-pool title to finish the week. Here's the quick version."
-   ],
+   "intro": [],
    "scoreboard": {
     "title": "Scoreboard",
     "meets": [
@@ -213,27 +208,27 @@ window.NEWSLETTER = {
        {
         "who": "Boys vs. Northridge",
         "score": "88–88",
-        "res": "T",
-        "sub": "Tied, down to the last relay!"
+        "res": "T"
        }
       ]
      },
      {
       "name": "Sat, Dec 5 · RedHawk Invite (home)",
       "champ": "1st of 11 teams · 734 pts",
-      "champSub": "South Bend Adams 2nd (528), NorthWood 3rd (390)"
+      "champSub": "Boys 1st (282), girls 2nd (134) · South Bend Adams 2nd overall, NorthWood 3rd"
      }
     ],
-    "links": "Full results: [Concord](https://ghsswimdive.github.io/results/2026-12-01-concord.pdf) · [Northridge & Plymouth](https://ghsswimdive.github.io/results/2026-12-03-northridge-plymouth.pdf) · [Invite team scores](https://ghsswimdive.github.io/results/2026-12-05-redhawk-invite-team-scores.pdf)"
+    "links": "Full results: [Concord](https://ghsswimdive.github.io/results/2026-12-01-concord.pdf) · [Northridge & Plymouth](https://ghsswimdive.github.io/results/2026-12-03-northridge-plymouth.pdf) · [RedHawk Invite](https://ghsswimdive.github.io/results/2026-12-05-redhawk-invite.pdf)",
+    "banner": "🏆 **Meet Results**"
    },
    "stats": [
     {
-     "n": "75",
-     "l": "Time drops"
+     "n": "73",
+     "l": "Lifetime best times this week"
     },
     {
      "n": "29",
-     "l": "Athletes who dropped time"
+     "l": "Athletes with a lifetime best"
     }
    ],
    "shouts": [],
@@ -241,32 +236,21 @@ window.NEWSLETTER = {
    "links": [],
    "sections": [
     {
-     "h": "Highlights",
+     "h": "Time drops",
      "body": [
-      {
-       "h": "Big moments",
-       "tone": "teal",
-       "list": [
-        "The boys' 400 free relay (**Luvan, Christian, Liam, JP**) beat both teams Thursday in **3:35.63**, almost 7 seconds faster than Tuesday.",
-        "**JP** won the 200 IM and 100 breast at the Invite, and **Milo** won the 200 free.",
-        "Our **800 free** and **600 free relays** both won at the Invite.",
-        "**Renee** won diving at Concord, and she and **Selah** went 2–3 at the Invite."
-       ]
-      }
-     ]
-    },
-    {
-     "h": "Who dropped time",
-     "body": [
-      "Biggest drops: **Val** −15.14 in the 100 back, **Ciarán** −6.68 in the 100 free, **Alec** −6.66 in the 100 fly and **Christian** −6.19 in the 500 free. Most drops this week:",
+      "**73 lifetime best times in one week**, from 29 different athletes! These athletes set the most:",
       {
        "chips": [
         {
-         "t": "Luvan",
+         "t": "Alec",
          "n": 6
         },
         {
-         "t": "Jasmine",
+         "t": "Caleb",
+         "n": 5
+        },
+        {
+         "t": "Kellan",
          "n": 5
         },
         {
@@ -274,7 +258,7 @@ window.NEWSLETTER = {
          "n": 5
         },
         {
-         "t": "JP",
+         "t": "Christian",
          "n": 4
         },
         {
@@ -284,7 +268,22 @@ window.NEWSLETTER = {
        ]
       },
       {
-       "collapse": "See all 75 time drops",
+       "h": "Big drops this week",
+       "tone": "teal",
+       "list": [
+        "**Val** · 100 back 2:15.84 → 2:00.70 (**−15.14**)",
+        "**Ciarán** · 100 free 1:21.33 → 1:14.65 (**−6.68**)",
+        "**Christian** · 500 free 6:00.13 → 5:53.94 (**−6.19**)",
+        "**Frida** · 500 free 7:56.09 → 7:50.30 (**−5.79**)",
+        "**Naomi** · 200 free 2:33.37 → 2:28.03 in one week (**−5.34**)",
+        "**Caleb** · 100 back 1:17.42 → 1:12.44 in one week (**−4.98**)",
+        "**Lauren** · 200 IM 2:31.07 → 2:28.39 (**−2.68**)",
+        "**Alec** · 100 fly 1:09.93 → 1:07.62 (**−2.31**)"
+       ],
+       "foot": "* **Frida's** official result shows 8:07.49 because one turn didn't register on the touchpad. Her real time was **7:50.30**!"
+      },
+      {
+       "collapse": "See every time drop by meet (75)",
        "items": [
         {
          "h": "Tuesday @ Concord",
@@ -324,7 +323,7 @@ window.NEWSLETTER = {
           "**Angel** · 50 free 25.66 (−0.34)",
           "**Caleb** · 100 back 1:12.44 (−3.11)",
           "**Ciarán** · 50 free (relay lead-off) 32.18 (−0.64)",
-          "**Frida** · 200 free 2:51.64 (−1.61), 500 free 7:50.30 (−5.79) *",
+          "**Frida** · 200 free 2:51.64 (−1.61), 500 free 7:50.30 (−5.79)",
           "**Jasmine** · 100 free 1:20.14 (−2.84), 50 free 33.41 (−1.07)",
           "**Luvan** · 100 back 1:05.38 (−0.32), 100 free (relay lead-off) 54.34 (−0.53), 200 IM 2:21.97 (−1.53)",
           "**Mauro** · 100 free 1:00.79 (−0.69)",
@@ -335,8 +334,7 @@ window.NEWSLETTER = {
           "**Sophie** · 100 free (relay lead-off) 1:11.55 (−1.46)",
           "**Val** · 50 free 33.04 (−0.53)"
          ],
-         "tone": "teal",
-         "foot": "* **Frida's** official result shows 8:07.49 because one turn didn't register on the touchpad, so the clock kept running. Her real time was **7:50.30**, another big drop!"
+         "tone": "teal"
         },
         {
          "h": "Saturday · RedHawk Invite",
@@ -359,7 +357,8 @@ window.NEWSLETTER = {
         },
         "Drops compare each swim to that athlete's fastest earlier time this season."
        ]
-      }
+      },
+      "Want to see your best times? [Team top times after the Invite (PDF)](https://ghsswimdive.github.io/results/top-times-2026-12-05.pdf)"
      ]
     },
     {
@@ -604,6 +603,16 @@ window.NEWSLETTER = {
     {
      "label": "Athlete Survey",
      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhEp1gNlfXAAeeWI6ZNfrSvX0Ikk444p1Gj-wcYa1r-ON5XQ/viewform"
+    }
+   ],
+   "lead": [
+    {
+     "h": "Thank you!",
+     "style": "thanks",
+     "body": [
+      "**Congratulations for making it through a difficult, busy, long, tiring week!** It's one of the hardest weeks of the season. There are so many things going on, and we had two majorly competitive meets alongside a larger invite with multiple moving parts.",
+      "**Thank you, athletes,** for sticking through and racing as we went throughout the week. I know it's not easy. We asked a lot of you this week and you came through. I'm proud of you, your efforts and what you were able to accomplish this week. **Great job!**"
+     ]
     }
    ]
   },
