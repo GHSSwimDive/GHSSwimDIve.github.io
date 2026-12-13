@@ -166,7 +166,6 @@ window.NEWSLETTER = {
    "season": "2026-27",
    "kicker": "Week of Dec 14, 2026",
    "title": "Pool Update & What's Next",
-   "draft": "Hidden until Coach Rupp publishes it.",
    "intro": [
     {
      "hype": "🛠️ **Practice is ON for Monday!** The pool company is here Monday morning to fix the competition pool."
@@ -181,7 +180,7 @@ window.NEWSLETTER = {
      "h": "Thursday @ Mishawaka",
      "body": [
       "**A sweep for both teams!** And **24 lifetime best times** in one night, including **Morgan** dropping **13.90 seconds** in the 200 free! In diving, **Selah** (186.00) and **Renee** (180.90) went 1–2.",
-   "⏱️ **Almost 5 minutes of lifetime-best time dropped as a team this season!**",
+      "⏱️ **Almost 5 minutes of lifetime-best time dropped as a team this season!**",
       {
        "h": "Lifetime bests",
        "tone": "blue",
@@ -238,7 +237,7 @@ window.NEWSLETTER = {
        ],
        "foot": "**Every shift is 2 games.** Arrival times are listed on the sign-up. **All athletes sign up and work at least 1 shift between the two dates.**"
       },
-      "**Every athlete is expected to help at at least one concession stand.** We know it's the holiday season, so there are two different dates: if one doesn't work for you, sign up for the other.",
+      "**Every athlete is expected to help at at least one concession stand.** We know it's the holiday season, so there are two different dates: if one doesn't work, sign up for the other date.",
       "**Each shift needs 3 adults and 8 athletes.** Athletes: type your **first and last name** in an open spot. **Parents are welcome to sign up too!**",
       {
        "btn": {
