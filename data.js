@@ -237,7 +237,13 @@ window.NEWSLETTER = {
        ],
        "foot": "**Arrival times are listed on the sign-up.**"
       },
-      "**Sign-up link coming soon.**"
+      "**Each shift needs 3 adults and 8 athletes.** Athletes: type your **first and last name** in an open spot. **Parents are welcome to sign up too!**",
+      {
+       "btn": {
+        "label": "Concessions Sign-Up",
+        "url": "https://docs.google.com/spreadsheets/d/1RNro8e3CoAfCDM8XLqGx2hhWlWIkK7QOKgYXu766Jvs/edit"
+       }
+      }
      ]
     },
     {
