@@ -162,6 +162,208 @@ window.NEWSLETTER = {
  "workerApi": "https://script.google.com/macros/s/AKfycbw4O038bKHbrOf7jVuoG1xJKRNbRgHLvJfHO1ib_bhji-evfAPRPaZYySJULLCC2nYyvw/exec",
  "issues": [
   {
+   "id": "2026-12-14",
+   "season": "2026-27",
+   "kicker": "Week of Dec 14, 2026",
+   "title": "Pool Update & What's Next",
+   "draft": "Hidden until Coach Rupp publishes it.",
+   "intro": [
+    {
+     "hype": "🛠️ **Practice is ON for Monday!** The pool company is here Monday morning to fix the competition pool."
+    }
+   ],
+   "stats": [],
+   "shouts": [],
+   "callouts": [],
+   "links": [],
+   "sections": [
+    {
+     "h": "Pool update",
+     "body": [
+      "In all my years coaching, I can only remember about **3 times** (besides the COVID year) that meets were changed or moved, so this is **not normal**. Since the Aquatic Center opened, this is only the **2nd time** something has broken, and both times, weirdly, on a late Friday afternoon.",
+      "Thankfully, this time **only the competition pool is affected**. The instructional pool is running normally. The pool company will be here **Monday morning** with replacement parts to get the competition pool back up and running.",
+      "**We're keeping practices as scheduled for Monday.** If anything comes up, we'll let you know ASAP."
+     ]
+    },
+    {
+     "h": "Warsaw make-up meet",
+     "body": [
+      "We still **don't have a make-up date** for the Warsaw meet. Because it's a **conference meet, it must be made up**.",
+      "As soon as anything is confirmed, I'll update this newsletter site and the Season schedule, and send it out through **Parent Square and Final Forms**."
+     ]
+    },
+    {
+     "h": "Concession stands: sign up!",
+     "style": "hot",
+     "body": [
+      "Athletics requires **every sports team** to work **2–3 concession stands each season** during football, basketball, soccer and track seasons. Ours are coming up:",
+      {
+       "h": "Our concession dates",
+       "tone": "red",
+       "list": [
+        "**Tuesday, Dec 22** · Basketball game",
+        "**Tuesday, Dec 29** · Basketball Tournament (4 games). There are **2 shifts of 2 games each**, so each sign-up covers **2 games**."
+       ],
+       "foot": "**Arrival times are listed on the sign-up.**"
+      },
+      "**Sign-up link coming soon.**"
+     ]
+    },
+    {
+     "h": "Team fees",
+     "style": "fees",
+     "body": [
+      "**Reminder: team fees are due ASAP.** Check your **team app** for your total. Checks can be made out to **Goshen High School**."
+     ]
+    },
+    {
+     "h": "Survey Corner",
+     "body": [
+      {
+       "pie": {
+        "h": "The coaches are stranded on a deserted island. Who survives the longest?",
+        "unit": "votes",
+        "items": [
+         {
+          "t": "Coach Joey",
+          "n": 11,
+          "c": "#B3122E"
+         },
+         {
+          "t": "Coach Alexa",
+          "n": 10,
+          "c": "#1F5FAD"
+         },
+         {
+          "t": "Coach Rick",
+          "n": 6,
+          "c": "#0E6E8C"
+         },
+         {
+          "t": "Coach Rupp",
+          "n": 2,
+          "c": "#F2B705",
+          "ink": "#3A2A00"
+         },
+         {
+          "t": "Coach Caleb",
+          "n": 1,
+          "c": "#2FB67C"
+         },
+         {
+          "t": "Coach Greg",
+          "n": 1,
+          "c": "#7B5EA7"
+         }
+        ],
+        "foot": "**Coach Joey** edges out **Coach Alexa** by one vote!"
+       }
+      },
+      {
+       "h": "Why them? Your best answers",
+       "tone": "red",
+       "list": [
+        "Coach Alexa: \"She's survived hot Pilates.\"",
+        "Coach Alexa: \"She's too stubborn to die.\"",
+        "Coach Alexa: \"She would not accept death by island.\"",
+        "Coach Joey: \"Not old, jacked strong. He will just swim off the island.\"",
+        "Coach Joey: \"He'd swim breaststroke away.\"",
+        "Coach Joey: \"Cause he aced his SAT.\"",
+        "Coach Rick: \"Back in his day it was harder to survive, so now he's wise.\"",
+        "Coach Rupp: \"She is the GOAT and she'll just use her superpowers and go back home.\""
+       ]
+      }
+     ]
+    }
+   ],
+   "schedule": [
+    {
+     "dow": "Mon",
+     "date": "Dec 14",
+     "items": [
+      {
+       "time": "3:45–6:00 PM",
+       "what": "Practice (as scheduled)",
+       "where": "Pool · we'll update you ASAP if anything changes",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Tue",
+     "date": "Dec 15",
+     "items": [
+      {
+       "time": "6:00–7:00 AM",
+       "what": "Weights (optional)",
+       "where": "GHS weight room · Interra Gym entrance",
+       "tag": "weights"
+      },
+      {
+       "time": "3:45–6:00 PM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Wed",
+     "date": "Dec 16",
+     "items": [
+      {
+       "time": "3:45–6:00 PM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Thu",
+     "date": "Dec 17",
+     "items": [
+      {
+       "time": "6:00–7:00 AM",
+       "what": "Weights (optional)",
+       "where": "GHS weight room · Interra Gym entrance",
+       "tag": "weights"
+      },
+      {
+       "time": "3:45–6:00 PM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Fri",
+     "date": "Dec 18",
+     "items": [
+      {
+       "time": "6:00–7:30 AM",
+       "what": "Swimmers: practice",
+       "where": "Pool",
+       "tag": "pool"
+      },
+      {
+       "time": "3:45–5:30 PM",
+       "what": "Divers: practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    }
+   ],
+   "survey": [
+    {
+     "label": "Athlete Survey",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc0kieZNYzvBqyTPAIf78nqDIZuin-nQx-kBHi4ExuHbrdx2w/viewform"
+    }
+   ]
+  },
+  {
    "id": "2026-12-07",
    "season": "2026-27",
    "theme": "ice",

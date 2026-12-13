@@ -296,6 +296,17 @@ main #sitealert{padding-block:16px 0}
 .sec-thanks .prose p{color:#1F2328}.sec-thanks .prose strong{color:#0B2545}
 .sec-thanks .prose p.sig{font-style:italic;color:#0E6E8C;font-weight:700}
 .todo.tone-red{background:#FFF4F5;border-color:#B3122E;border-width:3px}.todo.tone-red .todo-h{color:#B3122E;font-size:20px}.todo.tone-red li{font-weight:400;margin:6px 0}.todo.tone-red strong{font-weight:800;color:#8E0E24}.todo.tone-red p{color:#5B6570;font-style:italic}
+
+.pie{margin:10px 0 14px;background:#fff;border:3px solid #B3122E;border-radius:14px;padding:12px 14px}
+.pie figcaption{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#B3122E;font-size:18px;margin-bottom:6px}
+.pie-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.pie svg{width:190px;height:190px;flex:0 0 auto}
+.pie .pie-tot{fill:#1F2328}.pie .pie-sub{fill:#5B6570}
+.pie-key{list-style:none;margin:0;padding:0;flex:1 1 150px}
+.pie-key li{display:flex;align-items:center;gap:8px;margin:5px 0;color:#1F2328;font-size:16px}
+.pie-key i{width:16px;height:16px;border-radius:4px;flex:0 0 auto}
+.pie-key span{color:#5B6570}
+.pie-foot{color:#1F2328;margin:8px 0 0}
 .todo.tone-teal{background:#E8F6F8;border-color:#0E6E8C}.todo.tone-teal .todo-h{color:#0E6E8C}.todo.tone-teal li{font-weight:400}.todo.tone-teal strong{font-weight:800}.todo.tone-teal a{color:#0B5A73}
 /* Scoreboard */
 .sb{background:#0B2545;border-radius:16px;padding:16px;color:#fff;box-shadow:0 6px 18px rgba(11,37,69,.3)}
@@ -568,8 +579,18 @@ function renderResults(R){
 }
 document.addEventListener("click",e=>{const a=e.target.closest("[data-jump]");if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:"smooth"})});
 function todoBox(p){return `<div class="todo${p.tone?" tone-"+esc(p.tone):""}"><p class="todo-h">${esc(p.h)}</p><ul>${p.list.map(x=>`<li>${inl(x)}</li>`).join("")}</ul>${p.foot?`<p>${inl(p.foot)}</p>`:""}</div>`}
+function pieSVG(p){
+  const tot=p.items.reduce((a,x)=>a+x.n,0);let ang=-Math.PI/2;const R=90,r=48,cx=100,cy=100;
+  const segs=p.items.map(x=>{const a0=ang,a1=ang+2*Math.PI*x.n/tot;ang=a1;const big=(a1-a0)>Math.PI?1:0;
+    const P=(a,rad)=>[(cx+rad*Math.cos(a)).toFixed(2),(cy+rad*Math.sin(a)).toFixed(2)];
+    const [x0,y0]=P(a0,R),[x1,y1]=P(a1,R),[x2,y2]=P(a1,r),[x3,y3]=P(a0,r);
+    const mid=(a0+a1)/2,[lx,ly]=P(mid,(R+r)/2);
+    return `<path d="M${x0} ${y0}A${R} ${R} 0 ${big} 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 ${big} 0 ${x3} ${y3}Z" fill="${esc(x.c)}" stroke="#fff" stroke-width="2"/>`+(x.n/tot>=0.08?`<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="800" fill="${x.ink||"#fff"}">${x.n}</text>`:"")});
+  return `<figure class="pie"><figcaption>${esc(p.h)}</figcaption><div class="pie-row"><svg viewBox="0 0 200 200" role="img" aria-label="${esc(p.h)}">${segs.join("")}<text x="100" y="94" text-anchor="middle" font-size="26" font-weight="800" class="pie-tot">${tot}</text><text x="100" y="116" text-anchor="middle" font-size="12" class="pie-sub">${esc(p.unit||"votes")}</text></svg><ul class="pie-key">${p.items.map(x=>`<li><i style="background:${esc(x.c)}"></i><b>${esc(x.t)}</b> ${x.n} <span>(${Math.round(100*x.n/tot)}%)</span></li>`).join("")}</ul></div>${p.foot?`<p class="pie-foot">${inl(p.foot)}</p>`:""}</figure>`;
+}
 function bodyItem(p){
   if(typeof p!=="object")return `<p>${inl(p)}</p>`;
+  if(p.pie)return pieSVG(p.pie);
   if(p.chips)return `<ul class="chips">${p.chips.map(c=>`<li>${esc(c.t)}${c.n?`<b>${esc(String(c.n))}</b>`:""}</li>`).join("")}</ul>`;
   if(p.collapse)return `<details class="more"><summary>${esc(p.collapse)}</summary><div>${p.items.map(bodyItem).join("")}</div></details>`;
   return todoBox(p);
@@ -627,7 +648,7 @@ function issueText(is){
   (is.lead||[]).forEach(x=>{L.push(x.h.toUpperCase());x.body.forEach(p=>typeof p==="object"?(p.list||[]).forEach(y=>L.push("• "+plain(y))):L.push(plain(p),""))});
   if(is.scoreboard){L.push((is.scoreboard.title||"Scoreboard").toUpperCase());is.scoreboard.meets.forEach(m=>{L.push(m.name);(m.rows||[]).forEach(r=>L.push(`   ${plain(r.who)}: ${r.score} (${r.res})`));if(m.champ)L.push("   "+plain(m.champ)+(m.champSub?" – "+plain(m.champSub):""))});L.push("")}
   if(is.stats.length){is.stats.forEach(s=>L.push(`• ${s.n} – ${plain(s.l)}`));L.push("")}
-  is.sections.forEach(s=>{L.push(s.h.toUpperCase());const _f=p=>typeof p==="object"&&p.collapse?p.items:[p];s.body.flatMap(_f).forEach(p=>{if(typeof p==="object"&&p.chips){L.push(p.chips.map(c=>c.t+(c.n?" ("+c.n+")":"")).join(", "),"");return}if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
+  is.sections.forEach(s=>{L.push(s.h.toUpperCase());const _f=p=>typeof p==="object"&&p.collapse?p.items:[p];s.body.flatMap(_f).forEach(p=>{if(typeof p==="object"&&p.pie){L.push(p.pie.h.toUpperCase());p.pie.items.forEach(x=>L.push("• "+x.t+": "+x.n));L.push("");return}if(typeof p==="object"&&p.chips){L.push(p.chips.map(c=>c.t+(c.n?" ("+c.n+")":"")).join(", "),"");return}if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
   if(is.surveyCorner){const sc=is.surveyCorner;L.push((sc.title||"Survey Corner").toUpperCase());if(sc.intro)L.push(plain(sc.intro));(sc.blocks||[]).forEach(b=>{L.push(b.h+": "+b.items.map(x=>(x.t||x)+(x.n>1?" ×"+x.n:"")).join(", "));if(b.answer)L.push(plain(b.answer))});if(sc.tip){L.push(sc.tip.h.toUpperCase()+(sc.tip.stat?" ("+sc.tip.stat+" "+plain(sc.tip.statLabel)+")":""));sc.tip.body.forEach(p=>L.push(plain(p)));(sc.tip.list||[]).forEach(p=>L.push("• "+plain(p)))}L.push("")}
   if(is.shoutGroups){L.push("SHOUT-OUTS");is.shoutGroups.forEach(g=>{L.push(g.label);L.push("   "+g.names.join(", "))});L.push("")}
   if(is.shouts.length){L.push((is.shoutTitle||"Shout-outs").toUpperCase());is.shouts.forEach(s=>L.push(`• ${plain(s.who)} – ${plain(s.why)}`));L.push("")}
