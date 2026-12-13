@@ -178,6 +178,37 @@ window.NEWSLETTER = {
    "links": [],
    "sections": [
     {
+     "h": "Thursday @ Mishawaka",
+     "body": [
+      "**A sweep for both teams!** And **23 lifetime best times** in one night. In diving, **Selah** (186.00) and **Renee** (180.90) went 1–2.",
+      {
+       "h": "Lifetime bests",
+       "tone": "blue",
+       "list": [
+        "**AJ** · 100 back 1:11.97 (−0.67)",
+        "**Ava** · 500 free 6:41.74 (−1.97)",
+        "**Caleb** · 100 free 59.29 (−3.29), 100 back 1:10.59 (−1.85)",
+        "**Ciarán** · 50 free 32.06 (−0.12)",
+        "**Cris** · 100 free 1:28.13 (−4.47), 100 breast 2:12.47 (−10.20)",
+        "**Evy** · 200 IM 2:46.42 (−3.45)",
+        "**Frida** · 100 back 1:31.58 (−3.43)",
+        "**Jessica** · 200 IM 3:47.44 (−6.32)",
+        "**JP** · 50 free 24.49 (−0.11)",
+        "**Liam** · 200 IM 2:14.75 (−5.07)",
+        "**Luvan** · 500 free 5:48.25 (−17.70), 100 breast 1:14.91 (−4.81)",
+        "**Megan** · 50 free 29.09 (−0.31)",
+        "**Morgan** · 50 free 27.83 (−0.32)",
+        "**Naomi** · 200 IM 2:55.30 (−2.70)",
+        "**Natalie** · 500 free 6:52.56 (−35.02)",
+        "**Santi** · 200 free 2:12.14 (−3.80), 500 free 6:13.47 (−3.97)",
+        "**Solomon** · 100 back 1:40.53 (−0.37)",
+        "**Sophie** · 100 fly 1:23.45 (−1.32)",
+        "**Val** · 100 free 1:27.26 (−3.53)"
+       ]
+      }
+     ]
+    },
+    {
      "h": "Pool update",
      "body": [
       "In all my years coaching, I can only remember about **3 times** (besides the COVID year) that meets were changed or moved, so this is **not normal**. Since the Aquatic Center opened, this is only the **2nd time** something has broken, and both times, weirdly, on a late Friday afternoon.",
@@ -361,7 +392,29 @@ window.NEWSLETTER = {
      "label": "Athlete Survey",
      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc0kieZNYzvBqyTPAIf78nqDIZuin-nQx-kBHi4ExuHbrdx2w/viewform"
     }
-   ]
+   ],
+   "scoreboard": {
+    "banner": "🏆 **Meet Results**",
+    "title": "Scoreboard",
+    "meets": [
+     {
+      "name": "Thu, Dec 10 · @ Mishawaka",
+      "rows": [
+       {
+        "who": "Girls vs. Mishawaka",
+        "score": "141–36",
+        "res": "W"
+       },
+       {
+        "who": "Boys vs. Mishawaka",
+        "score": "124–43",
+        "res": "W"
+       }
+      ]
+     }
+    ],
+    "links": "[Full results (PDF)](https://ghsswimdive.github.io/results/2026-12-10-mishawaka.pdf)"
+   }
   },
   {
    "id": "2026-12-07",
