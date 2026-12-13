@@ -180,7 +180,7 @@ window.NEWSLETTER = {
     {
      "h": "Thursday @ Mishawaka",
      "body": [
-      "**A sweep for both teams!** And **23 lifetime best times** in one night. In diving, **Selah** (186.00) and **Renee** (180.90) went 1–2.",
+      "**A sweep for both teams!** And **24 lifetime best times** in one night, including **Morgan** dropping **13.90 seconds** in the 200 free! In diving, **Selah** (186.00) and **Renee** (180.90) went 1–2.",
       {
        "h": "Lifetime bests",
        "tone": "blue",
@@ -197,7 +197,7 @@ window.NEWSLETTER = {
         "**Liam** · 200 IM 2:14.75 (−5.07)",
         "**Luvan** · 500 free 5:48.25 (−17.70), 100 breast 1:14.91 (−4.81)",
         "**Megan** · 50 free 29.09 (−0.31)",
-        "**Morgan** · 50 free 27.83 (−0.32)",
+        "**Morgan** · 200 free 2:14.49 (**−13.90**), 50 free 27.83 (−0.32)",
         "**Naomi** · 200 IM 2:55.30 (−2.70)",
         "**Natalie** · 500 free 6:52.56 (−35.02)",
         "**Santi** · 200 free 2:12.14 (−3.80), 500 free 6:13.47 (−3.97)",
