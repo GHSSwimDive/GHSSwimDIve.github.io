@@ -181,6 +181,7 @@ window.NEWSLETTER = {
      "h": "Thursday @ Mishawaka",
      "body": [
       "**A sweep for both teams!** And **24 lifetime best times** in one night, including **Morgan** dropping **13.90 seconds** in the 200 free! In diving, **Selah** (186.00) and **Renee** (180.90) went 1–2.",
+   "⏱️ **Almost 5 minutes of lifetime-best time dropped as a team this season!**",
       {
        "h": "Lifetime bests",
        "tone": "blue",
