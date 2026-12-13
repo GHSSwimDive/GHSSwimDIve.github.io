@@ -237,6 +237,7 @@ window.NEWSLETTER = {
        ],
        "foot": "**Arrival times are listed on the sign-up.**"
       },
+      "**Every athlete is expected to help at at least one concession stand.** We know it's the holiday season, so there are two different dates: if one doesn't work for you, sign up for the other.",
       "**Each shift needs 3 adults and 8 athletes.** Athletes: type your **first and last name** in an open spot. **Parents are welcome to sign up too!**",
       {
        "btn": {
