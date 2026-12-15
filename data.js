@@ -361,6 +361,12 @@ window.NEWSLETTER = {
        "tag": "weights"
       },
       {
+       "time": "After school",
+       "what": "Athletes arrive to help set up · bring a snack",
+       "where": "GCS Aquatic Center",
+       "tag": "event"
+      },
+      {
        "time": "5:30 PM",
        "what": "Meet vs. Warsaw (home) · diving first",
        "where": "GCS Aquatic Center · rescheduled from Dec 12",
@@ -419,6 +425,7 @@ window.NEWSLETTER = {
      "h": "Warsaw meet: Thursday, Dec 17",
      "body": [
       "**UPDATE:** the Warsaw meet is now **Thursday, December 17** at home. **Diving starts at 5:30 PM.** Since it's a conference meet, it had to be made up, and we're glad to get it in before break!",
+      "**Athletes:** come to the pool **right after school like usual** to help set up, and **bring a snack** to eat before the meet.",
       "**Parents: please sign up again** for **timing, concessions and the computer table** on the [Meet Workers tab](#workers). Sign-ups from the Dec 12 date did not carry over."
      ],
      "style": "hot"
