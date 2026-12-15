@@ -1,7 +1,7 @@
 /* Newsletter content. Newest issue first. Updated weekly. */
 window.NEWSLETTER = {
  "swimathon": {"public": true, "title": "Swim-A-Thon 2026", "date": "Saturday, Nov 21", "totalYards": 182775, "teams": [{"name": "White", "swimmers": [{"name": "Santi", "laps": 330}, {"name": "AJ", "laps": 330}, {"name": "Ava", "laps": 257}, {"name": "Natalie", "laps": 240}, {"name": "Maeven", "laps": 224}], "divers": [{"name": "Renee", "dives": 101}], "totalLaps": 1381, "avg": 276.2, "yards": 34525, "place": 1}, {"name": "Blue", "swimmers": [{"name": "Luvan", "laps": 338}, {"name": "Angel", "laps": 288}, {"name": "Mauro", "laps": 274}, {"name": "Evy", "laps": 264}, {"name": "Caleb", "laps": 258}, {"name": "Susanna", "laps": 257}, {"name": "Miles", "laps": 76}], "divers": [{"name": "Selah", "dives": 105}], "totalLaps": 1755, "avg": 250.7, "yards": 43875, "place": 2}, {"name": "Red", "swimmers": [{"name": "JP", "laps": 358}, {"name": "Lauren", "laps": 342}, {"name": "Megan", "laps": 259}, {"name": "Kellan", "laps": 232}, {"name": "Solomon", "laps": 178}, {"name": "Rebeca", "laps": 128}, {"name": "Val", "laps": 122}], "divers": [], "totalLaps": 1619, "avg": 231.3, "yards": 40475, "place": 3}, {"name": "Gray", "swimmers": [{"name": "Liam", "laps": 352}, {"name": "Naomi", "laps": 272}, {"name": "Morgan", "laps": 261}, {"name": "Julian D.", "laps": 179}, {"name": "Melany", "laps": 144}, {"name": "Jessica", "laps": 86}], "divers": [{"name": "Julian U-A", "dives": 161}], "totalLaps": 1294, "avg": 215.7, "yards": 32350, "place": 4}, {"name": "Black", "swimmers": [{"name": "Milo", "laps": 260}, {"name": "Sophie", "laps": 238}, {"name": "Christian", "laps": 232}, {"name": "Alec", "laps": 232}, {"name": "Jasmine", "laps": 152}, {"name": "Yareck", "laps": 148}], "divers": [{"name": "Andria", "dives": 90}], "totalLaps": 1262, "avg": 210.3, "yards": 31550, "place": 5}], "swimmers": [{"name": "JP", "group": "Ledecky", "team": "Red", "laps": 358, "yards": 8950}, {"name": "Liam", "group": "Ledecky", "team": "Gray", "laps": 352, "yards": 8800}, {"name": "Lauren", "group": "Ledecky", "team": "Red", "laps": 342, "yards": 8550}, {"name": "Luvan", "group": "Ledecky", "team": "Blue", "laps": 338, "yards": 8450}, {"name": "Santi", "group": "Manuel", "team": "White", "laps": 330, "yards": 8250}, {"name": "AJ", "group": "Ledecky", "team": "White", "laps": 330, "yards": 8250}, {"name": "Angel", "group": "Manuel", "team": "Blue", "laps": 288, "yards": 7200}, {"name": "Mauro", "group": "Phelps", "team": "Blue", "laps": 274, "yards": 6850}, {"name": "Naomi", "group": "Phelps", "team": "Gray", "laps": 272, "yards": 6800}, {"name": "Evy", "group": "Phelps", "team": "Blue", "laps": 264, "yards": 6600}, {"name": "Morgan", "group": "Manuel", "team": "Gray", "laps": 261, "yards": 6525}, {"name": "Milo", "group": "Ledecky", "team": "Black", "laps": 260, "yards": 6500}, {"name": "Megan", "group": "Manuel", "team": "Red", "laps": 259, "yards": 6475}, {"name": "Caleb", "group": "King", "team": "Blue", "laps": 258, "yards": 6450}, {"name": "Ava", "group": "Manuel", "team": "White", "laps": 257, "yards": 6425}, {"name": "Susanna", "group": "King", "team": "Blue", "laps": 257, "yards": 6425}, {"name": "Natalie", "group": "Phelps", "team": "White", "laps": 240, "yards": 6000}, {"name": "Sophie", "group": "Phelps", "team": "Black", "laps": 238, "yards": 5950}, {"name": "Christian", "group": "Manuel", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Kellan", "group": "Phelps", "team": "Red", "laps": 232, "yards": 5800}, {"name": "Alec", "group": "King", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Maeven", "group": "King", "team": "White", "laps": 224, "yards": 5600}, {"name": "Julian D.", "group": "King", "team": "Gray", "laps": 179, "yards": 4475}, {"name": "Solomon", "group": "King", "team": "Red", "laps": 178, "yards": 4450}, {"name": "Jasmine", "group": "Dressel", "team": "Black", "laps": 152, "yards": 3800}, {"name": "Yareck", "group": "Phelps", "team": "Black", "laps": 148, "yards": 3700}, {"name": "Melany", "group": "Dressel", "team": "Gray", "laps": 144, "yards": 3600}, {"name": "Rebeca", "group": "King", "team": "Red", "laps": 128, "yards": 3200}, {"name": "Val", "group": "Dressel", "team": "Red", "laps": 122, "yards": 3050}, {"name": "Jessica", "group": "King", "team": "Gray", "laps": 86, "yards": 2150}, {"name": "Miles", "group": "Dressel", "team": "Blue", "laps": 76, "yards": 1900}], "divers": [{"name": "Julian U-A", "team": "Gray", "dives": 161}, {"name": "Selah", "team": "Blue", "dives": 105}, {"name": "Renee", "team": "White", "dives": 101}, {"name": "Andria", "team": "Black", "dives": 90}], "groups": [{"group": "Ledecky", "swimmers": [{"name": "JP", "team": "Red", "laps": 358, "yards": 8950}, {"name": "Liam", "team": "Gray", "laps": 352, "yards": 8800}, {"name": "Lauren", "team": "Red", "laps": 342, "yards": 8550}, {"name": "Luvan", "team": "Blue", "laps": 338, "yards": 8450}, {"name": "AJ", "team": "White", "laps": 330, "yards": 8250}, {"name": "Milo", "team": "Black", "laps": 260, "yards": 6500}]}, {"group": "Manuel", "swimmers": [{"name": "Santi", "team": "White", "laps": 330, "yards": 8250}, {"name": "Angel", "team": "Blue", "laps": 288, "yards": 7200}, {"name": "Morgan", "team": "Gray", "laps": 261, "yards": 6525}, {"name": "Megan", "team": "Red", "laps": 259, "yards": 6475}, {"name": "Ava", "team": "White", "laps": 257, "yards": 6425}, {"name": "Christian", "team": "Black", "laps": 232, "yards": 5800}]}, {"group": "Phelps", "swimmers": [{"name": "Mauro", "team": "Blue", "laps": 274, "yards": 6850}, {"name": "Naomi", "team": "Gray", "laps": 272, "yards": 6800}, {"name": "Evy", "team": "Blue", "laps": 264, "yards": 6600}, {"name": "Natalie", "team": "White", "laps": 240, "yards": 6000}, {"name": "Sophie", "team": "Black", "laps": 238, "yards": 5950}, {"name": "Kellan", "team": "Red", "laps": 232, "yards": 5800}, {"name": "Yareck", "team": "Black", "laps": 148, "yards": 3700}]}, {"group": "King", "swimmers": [{"name": "Caleb", "team": "Blue", "laps": 258, "yards": 6450}, {"name": "Susanna", "team": "Blue", "laps": 257, "yards": 6425}, {"name": "Alec", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Maeven", "team": "White", "laps": 224, "yards": 5600}, {"name": "Julian D.", "team": "Gray", "laps": 179, "yards": 4475}, {"name": "Solomon", "team": "Red", "laps": 178, "yards": 4450}, {"name": "Rebeca", "team": "Red", "laps": 128, "yards": 3200}, {"name": "Jessica", "team": "Gray", "laps": 86, "yards": 2150}]}, {"group": "Dressel", "swimmers": [{"name": "Jasmine", "team": "Black", "laps": 152, "yards": 3800}, {"name": "Melany", "team": "Gray", "laps": 144, "yards": 3600}, {"name": "Val", "team": "Red", "laps": 122, "yards": 3050}, {"name": "Miles", "team": "Blue", "laps": 76, "yards": 1900}]}, {"group": "Louganis (divers)", "divers": [{"name": "Julian U-A", "team": "Gray", "dives": 161}, {"name": "Selah", "team": "Blue", "dives": 105}, {"name": "Renee", "team": "White", "dives": 101}, {"name": "Andria", "team": "Black", "dives": 90}]}], "note": "One lap = 25 yards. Team places are based on average laps per swimmer, so teams with fewer swimmers aren't penalized."},
- "alert": null,
+ "alert": {"h": "NEW DATE: Warsaw meet is Thursday, Dec 17 (home)", "text": "The postponed meet vs. Warsaw is now **Thursday, December 17** at the GCS Aquatic Center. **Diving starts at 5:30 PM.**\n\n**Parents: please sign up again** for timing, concessions and the computer table. Sign-ups from Dec 12 did not carry over.", "link": "#workers", "linkLabel": "Sign up to help", "until": "2026-12-17"},
  "quickLinks": [
  {
   "label": "Family Form",
@@ -217,13 +217,6 @@ window.NEWSLETTER = {
      ]
     },
     {
-     "h": "Warsaw make-up meet",
-     "body": [
-      "We still **don't have a make-up date** for the Warsaw meet. Because it's a **conference meet, it must be made up**.",
-      "As soon as anything is confirmed, I'll update this newsletter site and the Season schedule, and send it out through **Parent Square and Final Forms**."
-     ]
-    },
-    {
      "h": "Concession stands: sign up!",
      "style": "hot",
      "body": [
@@ -368,10 +361,10 @@ window.NEWSLETTER = {
        "tag": "weights"
       },
       {
-       "time": "3:45–6:00 PM",
-       "what": "Practice",
-       "where": "Pool",
-       "tag": "pool"
+       "time": "5:30 PM",
+       "what": "Meet vs. Warsaw (home) · diving first",
+       "where": "GCS Aquatic Center · rescheduled from Dec 12",
+       "tag": "event"
       }
      ]
     },
@@ -420,7 +413,17 @@ window.NEWSLETTER = {
      }
     ],
     "links": "[Full results (PDF)](https://ghsswimdive.github.io/results/2026-12-10-mishawaka.pdf)"
-   }
+   },
+   "lead": [
+    {
+     "h": "Warsaw meet: Thursday, Dec 17",
+     "body": [
+      "**UPDATE:** the Warsaw meet is now **Thursday, December 17** at home. **Diving starts at 5:30 PM.** Since it's a conference meet, it had to be made up, and we're glad to get it in before break!",
+      "**Parents: please sign up again** for **timing, concessions and the computer table** on the [Meet Workers tab](#workers). Sign-ups from the Dec 12 date did not carry over."
+     ],
+     "style": "hot"
+    }
+   ]
   },
   {
    "id": "2026-12-07",
@@ -2358,12 +2361,12 @@ window.NEWSLETTER = {
     "tag": "away"
    },
    {
-    "d": "2026-12-12",
-    "t": "Postponed",
-    "n": "vs. Warsaw · POSTPONED",
-    "s": "No meet Dec 12 · new date to come",
+    "d": "2026-12-17",
+    "t": "5:30 PM",
+    "n": "vs. Warsaw",
+    "s": "Rescheduled from Dec 12 · diving first",
     "tag": "home"
-   },
+  },
    {
     "d": "2027-01-05",
     "t": "5:00 PM",
