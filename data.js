@@ -391,6 +391,18 @@ window.NEWSLETTER = {
        "tag": "pool"
       }
      ]
+    },
+    {
+     "dow": "Sat",
+     "date": "Dec 19",
+     "items": [
+      {
+       "time": "7:00–10:00 AM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
     }
    ],
    "survey": [
@@ -2538,6 +2550,10 @@ window.NEWSLETTER = {
     "n": "Skills & drills, 2:00–4:30 PM"
    },
    {
+    "d": "2026-12-19",
+    "n": "Saturday practice, 7:00–10:00 AM"
+   },
+   {
     "d": "2026-12-21",
     "n": "Winter break practices begin, 8:00–11:00 AM"
    },
@@ -2550,8 +2566,32 @@ window.NEWSLETTER = {
     "n": "New Year's Day practice, 12:00–2:00 PM"
    },
    {
+    "d": "2027-01-02",
+    "n": "Saturday practice, 7:00–10:00 AM"
+   },
+   {
+    "d": "2027-01-16",
+    "n": "Boys-only practice, 8:00–10:00 AM"
+   },
+   {
     "d": "2027-01-18",
     "n": "No school · practice 8:00–11:00 AM"
+   },
+   {
+    "d": "2027-01-23",
+    "n": "Saturday practice, 7:00–10:00 AM"
+   },
+   {
+    "d": "2027-01-30",
+    "n": "Girls-only practice, 8:00–10:00 AM"
+   },
+   {
+    "d": "2027-02-06",
+    "n": "Boys-only practice, 8:00–10:00 AM"
+   },
+   {
+    "d": "2027-02-13",
+    "n": "Boys-only practice, 7:00–10:00 AM"
    }
   ]
  }
