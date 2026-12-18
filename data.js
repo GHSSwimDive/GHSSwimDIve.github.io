@@ -381,7 +381,7 @@ window.NEWSLETTER = {
      "items": [
       {
        "time": "7:15 AM",
-       "what": "Swimmers: meet at GHS · **bring something to write with**",
+       "what": "Everyone (swimmers & divers): meet at GHS · **bring something to write with**",
        "where": "GHS · Mr. Wohlford's room (not the pool)",
        "tag": "event"
       },
