@@ -377,12 +377,13 @@ window.NEWSLETTER = {
     {
      "dow": "Fri",
      "date": "Dec 18",
+     "flag": "New time & place",
      "items": [
       {
-       "time": "6:00–7:30 AM",
-       "what": "Swimmers: practice",
-       "where": "Pool",
-       "tag": "pool"
+       "time": "7:15 AM",
+       "what": "Swimmers: meet at GHS · **bring something to write with**",
+       "where": "GHS · Mr. Wohlford's room (not the pool)",
+       "tag": "event"
       },
       {
        "time": "3:45–5:30 PM",
