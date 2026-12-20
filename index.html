@@ -351,7 +351,7 @@ main #sitealert{padding-block:16px 0}
 .hcal-title{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#1565A6;font-size:17px;margin:0 0 6px}
 .hcal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
 .hcal-dow{font-size:11px;font-weight:800;text-align:center;color:#5B6570;text-transform:uppercase}
-.hcal-c{min-width:0;overflow-wrap:break-word;min-height:66px;border-radius:7px;padding:3px 3px 4px;font-size:10.5px;line-height:1.2;background:#F3F6F9;color:#5B6570}
+.hcal-c{min-width:0;overflow-wrap:break-word;hyphens:manual;min-height:66px;border-radius:7px;padding:3px 3px 4px;font-size:10.5px;line-height:1.2;background:#F3F6F9;color:#5B6570}
 .hcal-c b{display:block;font-size:14px;color:#0E2A45}
 .hcal-c span{display:block;font-weight:700}
 .hcal-c.practice{background:#DDF1FF;border:1.5px solid #7CC4F0;color:#0B3D6B}
@@ -364,6 +364,8 @@ main #sitealert{padding-block:16px 0}
 .hcal-key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .hcal-notes{margin:8px 0 0;padding-left:18px;font-size:14px}.hcal-notes li{margin:3px 0;color:#0E2A45}
 .qrs{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 12px}.qr{background:#fff;border:2px solid #D9A400;border-radius:12px;padding:8px;text-align:center;width:150px}.qr img{width:130px;height:130px;image-rendering:pixelated;display:block;margin:0 auto 4px}.qr a{font-size:13px;font-weight:700;color:#6B4500!important;text-decoration:none}
+.hcal-icon{font-size:30px;line-height:1;text-align:center;margin:4px 0 2px}.hcal-c.off .hcal-icon+*{text-align:center}
+.signup-box{background:#FFF7DC;border:3px solid #D9A400;border-radius:16px;padding:12px 14px;margin:10px 0;box-shadow:0 4px 12px rgba(217,164,0,.25)}.signup-box .sb-h{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#8A5A00;font-size:22px;margin:0 0 6px}.signup-box p{color:#2A2000}.signup-box .btns a.btn.primary{background:#D9A400!important;color:#2A1A00!important;font-size:18px}
 .todo.tone-teal{background:#E8F6F8;border-color:#0E6E8C}.todo.tone-teal .todo-h{color:#0E6E8C}.todo.tone-teal li{font-weight:400}.todo.tone-teal strong{font-weight:800}.todo.tone-teal a{color:#0B5A73}
 /* Scoreboard */
 .sb{background:#0B2545;border-radius:16px;padding:16px;color:#fff;box-shadow:0 6px 18px rgba(11,37,69,.3)}
@@ -655,7 +657,7 @@ function renderHcal(c){
   for(let t=new Date(first);t<=last;t.setDate(t.getDate()+1)){
     const iso=t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0");
     const d=byDay[iso]||{};const mon=t.getDate()===1||iso===c.start?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][t.getMonth()]+" ":"";
-    g+=`<div class="hcal-c ${esc(d.type||"")}"><b>${mon}${t.getDate()}</b>${d.time?`<span>${esc(d.time)}</span>`:""}${d.label?esc(d.label):""}</div>`;
+    g+=`<div class="hcal-c ${esc(d.type||"")}"><b>${mon}${t.getDate()}</b>${d.time?`<span>${esc(d.time)}</span>`:""}${d.icon?`<div class="hcal-icon">${esc(d.icon)}</div>`:""}${d.label?esc(d.label):""}</div>`;
   }
   const key=[["practice","#DDF1FF","#7CC4F0","Practice"],["special","#FFF1B8","#D9A400","Special day"],["meet","#FDE3E7","#B3122E","Meet / team event"],["off","#ECEFF3","#C5CCD3","No practice"]];
   return `<div class="hcal">${c.h?`<p class="hcal-title">${esc(c.h)}</p>`:""}<div class="hcal-grid">${g}</div><div class="hcal-key">${key.map(k=>`<span><i style="background:${k[1]};border:1.5px solid ${k[2]}"></i>${k[3]}</span>`).join("")}</div>${c.notes?`<ul class="hcal-notes">${c.notes.map(n=>`<li>${inl(n)}</li>`).join("")}</ul>`:""}</div>`;
@@ -664,6 +666,8 @@ function bodyItem(p){
   if(typeof p!=="object")return `<p>${inl(p)}</p>`;
   if(p.pie)return pieSVG(p.pie);
   if(p.hcal)return renderHcal(p.hcal);
+  if(p.scoreboard)return renderScoreboard(p.scoreboard);
+  if(p.signup)return `<div class="signup-box"><p class="sb-h">${esc(p.signup.h)}</p>${(p.signup.body||[]).map(bodyItem).join("")}</div>`;
   if(p.qrs)return `<div class="qrs">${p.qrs.map(q=>`<div class="qr"><img src="${esc(q.img)}" alt="QR code: ${esc(q.label)}"><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.label)}</a></div>`).join("")}</div>`;
   if(p.snowmen)return `<div class="snowmen" aria-hidden="true">${esc(p.snowmen)}</div>`;
   if(p.chips)return `<ul class="chips">${p.chips.map(c=>`<li>${esc(c.t)}${c.n?`<b>${esc(String(c.n))}</b>`:""}</li>`).join("")}</ul>`;
@@ -724,7 +728,7 @@ function issueText(is){
   (is.lead||[]).forEach(x=>{L.push(x.h.toUpperCase());x.body.forEach(p=>typeof p==="object"?(p.list||[]).forEach(y=>L.push("• "+plain(y))):L.push(plain(p),""))});
   if(is.scoreboard){L.push((is.scoreboard.title||"Scoreboard").toUpperCase());is.scoreboard.meets.forEach(m=>{L.push(m.name);(m.rows||[]).forEach(r=>L.push(`   ${plain(r.who)}: ${r.score} (${r.res})`));if(m.champ)L.push("   "+plain(m.champ)+(m.champSub?" – "+plain(m.champSub):""))});L.push("")}
   if(is.stats.length){is.stats.forEach(s=>L.push(`• ${s.n} – ${plain(s.l)}`));L.push("")}
-  is.sections.forEach(s=>{L.push(s.h.toUpperCase());const _f=p=>typeof p==="object"&&p.collapse?p.items:[p];s.body.flatMap(_f).forEach(p=>{if(typeof p==="object"&&(p.snowmen||p.qrs))return;if(typeof p==="object"&&p.hcal){L.push((p.hcal.h||"Calendar").toUpperCase());(p.hcal.days||[]).forEach(d=>L.push("• "+d.d+": "+[d.time,d.label].filter(Boolean).join(" ")));(p.hcal.notes||[]).forEach(n=>L.push("• "+plain(n)));L.push("");return}if(typeof p==="object"&&p.pie){L.push(p.pie.h.toUpperCase());p.pie.items.forEach(x=>L.push("• "+x.t+": "+x.n));L.push("");return}if(typeof p==="object"&&p.btn){L.push(p.btn.label+": "+p.btn.url,"");return}if(typeof p==="object"&&p.chips){L.push(p.chips.map(c=>c.t+(c.n?" ("+c.n+")":"")).join(", "),"");return}if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
+  is.sections.forEach(s=>{L.push(s.h.toUpperCase());const _f=p=>typeof p==="object"&&p.collapse?p.items:[p];s.body.flatMap(_f).forEach(p=>{if(typeof p==="object"&&(p.snowmen||p.qrs||p.scoreboard))return;if(typeof p==="object"&&p.signup){L.push(p.signup.h.toUpperCase());p.signup.body.forEach(x=>{if(typeof x==="string")L.push(plain(x));else if(x.btn)L.push(x.btn.label+": "+x.btn.url)});L.push("");return}if(typeof p==="object"&&p.hcal){L.push((p.hcal.h||"Calendar").toUpperCase());(p.hcal.days||[]).forEach(d=>L.push("• "+d.d+": "+[d.time,d.label].filter(Boolean).join(" ")));(p.hcal.notes||[]).forEach(n=>L.push("• "+plain(n)));L.push("");return}if(typeof p==="object"&&p.pie){L.push(p.pie.h.toUpperCase());p.pie.items.forEach(x=>L.push("• "+x.t+": "+x.n));L.push("");return}if(typeof p==="object"&&p.btn){L.push(p.btn.label+": "+p.btn.url,"");return}if(typeof p==="object"&&p.chips){L.push(p.chips.map(c=>c.t+(c.n?" ("+c.n+")":"")).join(", "),"");return}if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
   if(is.surveyCorner){const sc=is.surveyCorner;L.push((sc.title||"Survey Corner").toUpperCase());if(sc.intro)L.push(plain(sc.intro));(sc.blocks||[]).forEach(b=>{L.push(b.h+": "+b.items.map(x=>(x.t||x)+(x.n>1?" ×"+x.n:"")).join(", "));if(b.answer)L.push(plain(b.answer))});if(sc.tip){L.push(sc.tip.h.toUpperCase()+(sc.tip.stat?" ("+sc.tip.stat+" "+plain(sc.tip.statLabel)+")":""));sc.tip.body.forEach(p=>L.push(plain(p)));(sc.tip.list||[]).forEach(p=>L.push("• "+plain(p)))}L.push("")}
   if(is.shoutGroups){L.push("SHOUT-OUTS");is.shoutGroups.forEach(g=>{L.push(g.label);L.push("   "+g.names.join(", "))});L.push("")}
   if(is.shouts.length){L.push((is.shoutTitle||"Shout-outs").toUpperCase());is.shouts.forEach(s=>L.push(`• ${plain(s.who)} – ${plain(s.why)}`));L.push("")}
