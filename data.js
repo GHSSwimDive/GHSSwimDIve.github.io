@@ -318,8 +318,9 @@ window.NEWSLETTER = {
          {
           "d": "2026-12-22",
           "time": "8–11 AM",
-          "label": "Conces­sions",
-          "type": "special"
+          "label": "GHS Conces­sions",
+          "type": "special",
+          "after": true
          },
          {
           "d": "2026-12-23",
@@ -351,14 +352,16 @@ window.NEWSLETTER = {
           "d": "2026-12-28",
           "time": "8–11 AM",
           "type": "meet",
-          "label": "Alumni Meet 6:30",
-          "icon": "🏊"
+          "label": "Alumni Meet 5:45 PM",
+          "icon": "🏊",
+          "after": true
          },
          {
           "d": "2026-12-29",
           "time": "8–11 AM",
-          "label": "Conces­sions",
-          "type": "special"
+          "label": "GHS Conces­sions",
+          "type": "special",
+          "after": true
          },
          {
           "d": "2026-12-30",
@@ -386,7 +389,7 @@ window.NEWSLETTER = {
         "notes": [
          "**Most break practices are 8:00–11:00 AM.** Thu, Dec 24 is our **12 Days of Swim-mas** practice! Wed, Dec 30 runs **8 AM–noon** (100×100s + team breakfast), New Year's Day is **12–2 PM**, and Sat, Jan 2 is **7–10 AM**.",
          "**No practice** Christmas Day (Fri, Dec 25) or Sat, Dec 26.",
-         "**Alumni Meet: Mon, Dec 28, 6:30 PM.** Our swimmers aren't racing in it. They'll be **helping run the meet** (timing and more), so plan on it!",
+         "**Alumni Meet: Mon, Dec 28.** Swimmers **arrive by 5:45 PM** (meet starts at 6:30). They aren't racing in it. They'll be **helping run the meet** (timing and more).",
          "**Concession stands:** Tue, Dec 22 (arrive 4:45 PM) and Tue, Dec 29. Athletes on the Dec 29 **morning** shift leave practice early to arrive by 9:45 AM."
         ]
        }
@@ -2956,7 +2959,7 @@ window.NEWSLETTER = {
    },
    {
     "d": "2026-12-28",
-    "n": "Alumni Meet, 6:30 PM · our swimmers help run it (timing)"
+    "n": "Alumni Meet, 6:30 PM · swimmers arrive 5:45 PM to help run it (timing)"
    },
    {
     "d": "2027-01-01",
