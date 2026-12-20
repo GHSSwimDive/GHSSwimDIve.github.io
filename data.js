@@ -387,9 +387,10 @@ window.NEWSLETTER = {
          }
         ],
         "notes": [
-         "**Most break practices are 8:00–11:00 AM.** Thu, Dec 24 is our **12 Days of Swim-mas** practice! Wed, Dec 30 runs **8 AM–noon** (100×100s + team breakfast), New Year's Day is **12–2 PM**, and Sat, Jan 2 is **7–10 AM**.",
+         "🆕 **New days this year!** **12 Days of Swim-mas** is **Thu, Dec 24**, and **100×100s** are **Wed, Dec 30**.",
+         "**Most break practices are 8:00–11:00 AM.** Wed, Dec 30 runs **8 AM–noon** (100×100s + team breakfast), New Year's Day is **12–2 PM**, and Sat, Jan 2 is **7–10 AM**.",
          "**No practice** Christmas Day (Fri, Dec 25) or Sat, Dec 26.",
-         "**Alumni Meet: Mon, Dec 28.** Swimmers **arrive by 5:45 PM** (meet starts at 6:30). They aren't racing in it. They'll be **helping run the meet** (timing and more).",
+         "**Alumni Meet: Mon, Dec 28.** Swimmers **arrive by 5:45 PM** (meet starts at 6:30). We aren't racing in it. We'll be **helping run the meet** (timing and more).",
          "**Concession stands:** Tue, Dec 22 (arrive 4:45 PM) and Tue, Dec 29. Athletes on the Dec 29 **morning** shift leave practice early to arrive by 9:45 AM."
         ]
        }
@@ -418,7 +419,7 @@ window.NEWSLETTER = {
      ]
     },
     {
-     "h": "🥞 100×100s + breakfast sign-ups",
+     "h": "🥞 100×100s, Breakfast & Senior Meal Sign-Ups",
      "style": "hot",
      "body": [
       "**100×100s are moving to Wednesday, December 30**, with a **team breakfast together after practice**! I know the new day affects some of you, but having 100×100s on Wednesday will make our training **much more fluid** around the other trainings we have planned.",
@@ -518,7 +519,7 @@ window.NEWSLETTER = {
      "items": [
       {
        "time": "8:00–11:00 AM",
-       "what": "🎄 12 Days of Swim-mas practice!",
+       "what": "🎄 12 Days of Swim-mas practice! (🆕 new day this year)",
        "where": "Pool",
        "tag": "pool"
       }
