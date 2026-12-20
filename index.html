@@ -465,7 +465,7 @@ main .qlwrap{padding-block:16px 0;display:flex;flex-direction:row;flex-wrap:wrap
 .ql:hover{background:#174A88;border-color:#174A88}
 .ql:focus-visible{outline:3px solid #9CC6EE;outline-offset:2px}
 .ql.survey{background:var(--red);border-color:var(--red)}
-.ql.survey:hover{filter:brightness(.9)}
+.ql-note{flex:1 1 100%;width:100%;margin:2px 0 0!important}.ql.survey:hover{filter:brightness(.9)}
 .ql.new{background:#0E8A84;border-color:#0E8A84}
 .ql.new:hover{background:#0A6D68;border-color:#0A6D68}
 .ql .newtag{background:#fff;color:#0A6D68;font-size:11px;padding:2px 6px;border-radius:999px;letter-spacing:.06em}
@@ -910,7 +910,7 @@ function renderQuickLinks(){
   const cur=(typeof ISSUES!=="undefined"&&ISSUES[0])||null;
   ((cur&&cur.survey)||[]).filter(x=>x.url&&(!x.until||todayISO()<=x.until)).slice().reverse().forEach(x=>links.unshift({label:x.label,url:x.url,style:"survey"}));
   if(!links.length){box.hidden=true;return}
-  box.innerHTML=links.map(l=>{const ext=/^https?:/.test(l.url)||/\.pdf$/.test(l.url);return `<a class="ql${l.style==="new"?" new":""}${l.style==="survey"?" survey":""}" href="${esc(l.url)}"${ext?' target="_blank" rel="noopener"':""}>${l.style==="new"?'<span class="newtag">NEW</span>':""}${esc(l.label)}${ext?" ↗":""}</a>`}).join("");
+  box.innerHTML=links.map(l=>{const ext=/^https?:/.test(l.url)||/\.pdf$/.test(l.url);return `<a class="ql${l.style==="new"?" new":""}${l.style==="survey"?" survey":""}" href="${esc(l.url)}"${ext?' target="_blank" rel="noopener"':""}>${l.style==="new"?'<span class="newtag">NEW</span>':""}${esc(l.label)}${ext?" ↗":""}</a>`}).map((h,k)=>k===0&&links[0].style==="survey"&&cur&&cur.surveyNote?h+`<p class="alert-line ql-note">${inl(cur.surveyNote)}</p>`:h).join("");
   box.hidden=false;
 }
 function renderLeaf(){

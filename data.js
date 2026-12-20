@@ -167,13 +167,10 @@ window.NEWSLETTER = {
    "theme": "frost",
    "kicker": "Week of Dec 21, 2026",
    "title": "Winter Break Training ❄️",
-   "draft": "Hidden until Coach Rupp publishes it.",
+   "surveyNote": "📝 Please complete this week's **Athlete Survey before TUESDAY's practice**.",
    "intro": [
     {
      "hype": "⛄ **Winter Break Training is here!** Mornings in the pool, building toward NLC and Sectionals."
-    },
-    {
-     "alert": "📝 Please complete this week's **Athlete Survey before TUESDAY's practice** (red button at the top)."
     }
    ],
    "stats": [],
