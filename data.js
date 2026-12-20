@@ -179,6 +179,35 @@ window.NEWSLETTER = {
    "links": [],
    "sections": [
     {
+     "h": "Thursday vs. Warsaw",
+     "body": [
+      "Warsaw is one of the toughest teams on our schedule, and we raced them **on a makeup date in the middle of a busy week**. The scoreboard didn't go our way, but **21 best times** by **16 athletes** did! ⏱️ That brings our team total to **about 5 minutes 40 seconds** dropped this season.",
+      "**Morgan** broke a minute in the 100 free (**59.46**)! And our girls divers swept diving: **Renee, Selah and Andria** went **1–2–3**.",
+      {
+       "h": "Best times vs. Warsaw",
+       "tone": "blue",
+       "list": [
+        "**Andria** · 50 free 29.51 (−0.41)",
+        "**Ava** · 50 free 29.09 (−0.26), 50 back (relay lead-off) 33.78 (−0.43)",
+        "**Caleb** · 100 back 1:10.07 (−0.52)",
+        "**Christian** · 500 free 5:49.93 (−4.01)",
+        "**Ciarán** · 100 breast 1:44.20 (−2.74)",
+        "**Cris** · 50 free 38.42 (−0.99)",
+        "**Jasmine** · 100 free 1:16.93 (−3.21)",
+        "**Jessica** · 100 back 1:45.10 (−3.24), 100 fly 1:37.54 (−0.36)",
+        "**JP** · 50 back (relay lead-off) 28.33 (−0.08)",
+        "**Julian D.** · 100 free 1:16.67 (−0.28)",
+        "**Kellan** · 100 breast 1:20.59 (−0.14)",
+        "**Liam** · 200 IM 2:12.67 (−2.08)",
+        "**Morgan** · 100 free 59.46 (−1.24), 200 IM 2:27.50 (−1.19)",
+        "**Naomi** · 200 free 2:25.21 (−2.82), 100 free 1:06.12 (−1.13)",
+        "**Selah** · 50 free (relay lead-off) 34.58 (−0.56)",
+        "**Val** · 100 back 1:46.16 (−14.54), 50 free 32.29 (−0.75)"
+       ]
+      }
+     ]
+    },
+    {
      "h": "⛄ Winter Break Training",
      "style": "winter",
      "body": [
@@ -279,8 +308,8 @@ window.NEWSLETTER = {
          {
           "d": "2026-12-24",
           "time": "8–11 AM",
-          "label": "Skills",
-          "type": "practice"
+          "label": "Swim-mas ⛄",
+          "type": "special"
          },
          {
           "d": "2026-12-25",
@@ -372,9 +401,9 @@ window.NEWSLETTER = {
          }
         ],
         "notes": [
-         "**Most break practices are 8:00–11:00 AM.** Wed, Dec 30 runs **8 AM–noon** (100×100s + team breakfast), New Year's Day is **12–2 PM**, and Sat, Jan 2 is **7–10 AM**.",
+         "**Most break practices are 8:00–11:00 AM.** Thu, Dec 24 is our **12 Days of Swim-mas** practice! Wed, Dec 30 runs **8 AM–noon** (100×100s + team breakfast), New Year's Day is **12–2 PM**, and Sat, Jan 2 is **7–10 AM**.",
          "**No practice** Christmas Day (Fri, Dec 25) or Sat, Dec 26.",
-         "**Concession stands:** Tue, Dec 22 (arrive 4:45 PM) and Tue, Dec 29 (two shifts).",
+         "**Concession stands:** Tue, Dec 22 (arrive 4:45 PM) and Tue, Dec 29. Athletes on the Dec 29 **morning** shift leave practice early to arrive by 9:45 AM.",
          "**Meets:** Tue, Jan 5 @ NorthWood (5:00 PM) • Thu, Jan 7 **Senior Night** vs. Elkhart (home) • Sat, Jan 9 vs. Wawasee (home, 9:00 AM).",
          "**Back to school Mon, Jan 4:** regular 3:45–6:00 PM practice. **Team fees are due Fri, Jan 8.**"
         ]
@@ -494,7 +523,7 @@ window.NEWSLETTER = {
      "items": [
       {
        "time": "8:00–11:00 AM",
-       "what": "Practice: skills & drills",
+       "what": "🎄 12 Days of Swim-mas practice!",
        "where": "Pool",
        "tag": "pool"
       }
@@ -530,7 +559,28 @@ window.NEWSLETTER = {
      "label": "Athlete Survey",
      "url": "https://docs.google.com/forms/d/e/1FAIpQLSePohREMQmUqMAas1kzxJCoPDiVKb89oJwFqLqTtSiPh0x3ow/viewform"
     }
-   ]
+   ],
+   "scoreboard": {
+    "title": "🏆 Meet Results",
+    "meets": [
+     {
+      "name": "Thu, Dec 17 · vs. Warsaw (home)",
+      "rows": [
+       {
+        "who": "Girls vs. Warsaw",
+        "score": "78–108",
+        "res": "L"
+       },
+       {
+        "who": "Boys vs. Warsaw",
+        "score": "56–127",
+        "res": "L"
+       }
+      ]
+     }
+    ],
+    "links": "[Full results (PDF)](https://ghsswimdive.github.io/results/2026-12-17-warsaw.pdf)"
+   }
   },
   {
    "id": "2026-12-14",
