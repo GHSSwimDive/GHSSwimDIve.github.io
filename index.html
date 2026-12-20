@@ -365,7 +365,7 @@ main #sitealert{padding-block:16px 0}
 .hcal-notes{margin:8px 0 0;padding-left:18px;font-size:14px}.hcal-notes li{margin:3px 0;color:#0E2A45}
 .qrs{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 12px}.qr{background:#fff;border:2px solid #D9A400;border-radius:12px;padding:8px;text-align:center;width:150px}.qr img{width:130px;height:130px;image-rendering:pixelated;display:block;margin:0 auto 4px}.qr a{font-size:13px;font-weight:700;color:#6B4500!important;text-decoration:none}
 .hcal-icon{font-size:30px;line-height:1;text-align:center;margin:4px 0 2px}.hcal-c.off .hcal-icon+*{text-align:center}
-.signup-box{background:#FFF7DC;border:3px solid #D9A400;border-radius:16px;padding:12px 14px;margin:10px 0;box-shadow:0 4px 12px rgba(217,164,0,.25)}.signup-box .sb-h{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#8A5A00;font-size:22px;margin:0 0 6px}.signup-box p{color:#2A2000}.signup-box .btns a.btn.primary{background:#D9A400!important;color:#2A1A00!important;font-size:18px}
+.signup-box{background:#FFF7DC;border:3px solid #D9A400;border-radius:16px;padding:12px 14px;margin:10px 0;box-shadow:0 4px 12px rgba(217,164,0,.25)}.signup-box .sb-h{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#8A5A00;font-size:22px;margin:0 0 6px}.signup-box p{color:#2A2000}.signup-box .btns a.btn.primary{background:#D9A400!important;color:#2A1A00!important;font-size:18px}.signup-box .qrs{display:flex;flex-wrap:nowrap;gap:10px}.signup-box .qr{flex:1 1 0;min-width:0;max-width:160px}.signup-box .qr img{width:100%;height:auto}.signup-box .btns a.btn.primary.btn-red{background:#B3122E!important;color:#fff!important;border-color:#7A0C1F}
 .todo.tone-teal{background:#E8F6F8;border-color:#0E6E8C}.todo.tone-teal .todo-h{color:#0E6E8C}.todo.tone-teal li{font-weight:400}.todo.tone-teal strong{font-weight:800}.todo.tone-teal a{color:#0B5A73}
 /* Scoreboard */
 .sb{background:#0B2545;border-radius:16px;padding:16px;color:#fff;box-shadow:0 6px 18px rgba(11,37,69,.3)}
@@ -671,7 +671,7 @@ function bodyItem(p){
   if(p.qrs)return `<div class="qrs">${p.qrs.map(q=>`<div class="qr"><img src="${esc(q.img)}" alt="QR code: ${esc(q.label)}"><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.label)}</a></div>`).join("")}</div>`;
   if(p.snowmen)return `<div class="snowmen" aria-hidden="true">${esc(p.snowmen)}</div>`;
   if(p.chips)return `<ul class="chips">${p.chips.map(c=>`<li>${esc(c.t)}${c.n?`<b>${esc(String(c.n))}</b>`:""}</li>`).join("")}</ul>`;
-  if(p.btn)return `<div class="btns"><a class="btn primary" href="${esc(p.btn.url)}" target="_blank" rel="noopener">${esc(p.btn.label)} ↗</a></div>`;
+  if(p.btn)return `<div class="btns"><a class="btn primary${p.btn.tone?" btn-"+esc(p.btn.tone):""}" href="${esc(p.btn.url)}" target="_blank" rel="noopener">${esc(p.btn.label)} ↗</a></div>`;
   if(p.collapse)return `<details class="more"><summary>${esc(p.collapse)}</summary><div>${p.items.map(bodyItem).join("")}</div></details>`;
   return todoBox(p);
 }
