@@ -231,11 +231,11 @@ window.NEWSLETTER = {
        "h": "And the games",
        "tone": "teal",
        "list": [
-        "🎈 **Reindeer Balloon Taps:** one balloon per lane. If it hit the water, your lane was out. 🥇 **Winners: Morgan, Megan, Evy and Liam!**",
+        "🎈 **Reindeer Balloon Taps:** one balloon per lane. If it hit the water, your lane was out. 🥇 **Winners: Liam, Christian and JP!**",
+        "🎶 **Name That Carol:** 5 seconds of a carol, and the first lane to sing the next line scored. 🥇 **Winners: Morgan, Megan and Evy!**",
         "🦖 **Dino Santa Sleigh Ride:** Santa rode the dinosaur while two reindeer towed. 🥇 **Winners: the divers!**"
        ]
       },
-      {"h": "🏆 Game winners", "tone": "gold", "list": ["🦌 **Reindeer Balloon Taps:** Liam, Christian, JP", "🎶 **Name That Carol:** Morgan, Megan, Evy"]},
       {
        "gallery": [
         {
