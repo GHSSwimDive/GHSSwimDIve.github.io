@@ -165,7 +165,6 @@ window.NEWSLETTER = {
    "id": "2026-12-28",
    "season": "2026-27",
    "theme": "newyear",
-   "draft": "Hidden until Coach Rupp publishes it.",
    "kicker": "Week of Dec 28, 2026",
    "stats": [],
    "shouts": [],
