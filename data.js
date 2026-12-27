@@ -235,6 +235,7 @@ window.NEWSLETTER = {
         "🦖 **Dino Santa Sleigh Ride:** Santa rode the dinosaur while two reindeer towed. 🥇 **Winners: the divers!**"
        ]
       },
+      {"h": "🏆 Game winners", "tone": "gold", "list": ["🦌 **Reindeer Balloon Taps:** Liam, Christian, JP", "🎶 **Name That Carol:** Morgan, Megan, Evy"]},
       {
        "gallery": [
         {
