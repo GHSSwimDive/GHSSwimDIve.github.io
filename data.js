@@ -1,6 +1,6 @@
 /* Newsletter content. Newest issue first. Updated weekly. */
 window.NEWSLETTER = {
- "swimathon": {"public": true, "title": "Swim-A-Thon 2026", "date": "Saturday, Nov 21", "totalYards": 182775, "teams": [{"name": "White", "swimmers": [{"name": "Santi", "laps": 330}, {"name": "AJ", "laps": 330}, {"name": "Ava", "laps": 257}, {"name": "Natalie", "laps": 240}, {"name": "Maeven", "laps": 224}], "divers": [{"name": "Renee", "dives": 101}], "totalLaps": 1381, "avg": 276.2, "yards": 34525, "place": 1}, {"name": "Blue", "swimmers": [{"name": "Luvan", "laps": 338}, {"name": "Angel", "laps": 288}, {"name": "Mauro", "laps": 274}, {"name": "Evy", "laps": 264}, {"name": "Caleb", "laps": 258}, {"name": "Susanna", "laps": 257}, {"name": "Miles", "laps": 76}], "divers": [{"name": "Selah", "dives": 105}], "totalLaps": 1755, "avg": 250.7, "yards": 43875, "place": 2}, {"name": "Red", "swimmers": [{"name": "JP", "laps": 358}, {"name": "Lauren", "laps": 342}, {"name": "Megan", "laps": 259}, {"name": "Kellan", "laps": 232}, {"name": "Solomon", "laps": 178}, {"name": "Rebeca", "laps": 128}, {"name": "Val", "laps": 122}], "divers": [], "totalLaps": 1619, "avg": 231.3, "yards": 40475, "place": 3}, {"name": "Gray", "swimmers": [{"name": "Liam", "laps": 352}, {"name": "Naomi", "laps": 272}, {"name": "Morgan", "laps": 261}, {"name": "Julian D.", "laps": 179}, {"name": "Melany", "laps": 144}, {"name": "Jessica", "laps": 86}], "divers": [{"name": "Julian U-A", "dives": 161}], "totalLaps": 1294, "avg": 215.7, "yards": 32350, "place": 4}, {"name": "Black", "swimmers": [{"name": "Milo", "laps": 260}, {"name": "Sophie", "laps": 238}, {"name": "Christian", "laps": 232}, {"name": "Alec", "laps": 232}, {"name": "Jasmine", "laps": 152}, {"name": "Yareck", "laps": 148}], "divers": [{"name": "Andria", "dives": 90}], "totalLaps": 1262, "avg": 210.3, "yards": 31550, "place": 5}], "swimmers": [{"name": "JP", "group": "Ledecky", "team": "Red", "laps": 358, "yards": 8950}, {"name": "Liam", "group": "Ledecky", "team": "Gray", "laps": 352, "yards": 8800}, {"name": "Lauren", "group": "Ledecky", "team": "Red", "laps": 342, "yards": 8550}, {"name": "Luvan", "group": "Ledecky", "team": "Blue", "laps": 338, "yards": 8450}, {"name": "Santi", "group": "Manuel", "team": "White", "laps": 330, "yards": 8250}, {"name": "AJ", "group": "Ledecky", "team": "White", "laps": 330, "yards": 8250}, {"name": "Angel", "group": "Manuel", "team": "Blue", "laps": 288, "yards": 7200}, {"name": "Mauro", "group": "Phelps", "team": "Blue", "laps": 274, "yards": 6850}, {"name": "Naomi", "group": "Phelps", "team": "Gray", "laps": 272, "yards": 6800}, {"name": "Evy", "group": "Phelps", "team": "Blue", "laps": 264, "yards": 6600}, {"name": "Morgan", "group": "Manuel", "team": "Gray", "laps": 261, "yards": 6525}, {"name": "Milo", "group": "Ledecky", "team": "Black", "laps": 260, "yards": 6500}, {"name": "Megan", "group": "Manuel", "team": "Red", "laps": 259, "yards": 6475}, {"name": "Caleb", "group": "King", "team": "Blue", "laps": 258, "yards": 6450}, {"name": "Ava", "group": "Manuel", "team": "White", "laps": 257, "yards": 6425}, {"name": "Susanna", "group": "King", "team": "Blue", "laps": 257, "yards": 6425}, {"name": "Natalie", "group": "Phelps", "team": "White", "laps": 240, "yards": 6000}, {"name": "Sophie", "group": "Phelps", "team": "Black", "laps": 238, "yards": 5950}, {"name": "Christian", "group": "Manuel", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Kellan", "group": "Phelps", "team": "Red", "laps": 232, "yards": 5800}, {"name": "Alec", "group": "King", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Maeven", "group": "King", "team": "White", "laps": 224, "yards": 5600}, {"name": "Julian D.", "group": "King", "team": "Gray", "laps": 179, "yards": 4475}, {"name": "Solomon", "group": "King", "team": "Red", "laps": 178, "yards": 4450}, {"name": "Jasmine", "group": "Dressel", "team": "Black", "laps": 152, "yards": 3800}, {"name": "Yareck", "group": "Phelps", "team": "Black", "laps": 148, "yards": 3700}, {"name": "Melany", "group": "Dressel", "team": "Gray", "laps": 144, "yards": 3600}, {"name": "Rebeca", "group": "King", "team": "Red", "laps": 128, "yards": 3200}, {"name": "Val", "group": "Dressel", "team": "Red", "laps": 122, "yards": 3050}, {"name": "Jessica", "group": "King", "team": "Gray", "laps": 86, "yards": 2150}, {"name": "Miles", "group": "Dressel", "team": "Blue", "laps": 76, "yards": 1900}], "divers": [{"name": "Julian U-A", "team": "Gray", "dives": 161}, {"name": "Selah", "team": "Blue", "dives": 105}, {"name": "Renee", "team": "White", "dives": 101}, {"name": "Andria", "team": "Black", "dives": 90}], "groups": [{"group": "Ledecky", "swimmers": [{"name": "JP", "team": "Red", "laps": 358, "yards": 8950}, {"name": "Liam", "team": "Gray", "laps": 352, "yards": 8800}, {"name": "Lauren", "team": "Red", "laps": 342, "yards": 8550}, {"name": "Luvan", "team": "Blue", "laps": 338, "yards": 8450}, {"name": "AJ", "team": "White", "laps": 330, "yards": 8250}, {"name": "Milo", "team": "Black", "laps": 260, "yards": 6500}]}, {"group": "Manuel", "swimmers": [{"name": "Santi", "team": "White", "laps": 330, "yards": 8250}, {"name": "Angel", "team": "Blue", "laps": 288, "yards": 7200}, {"name": "Morgan", "team": "Gray", "laps": 261, "yards": 6525}, {"name": "Megan", "team": "Red", "laps": 259, "yards": 6475}, {"name": "Ava", "team": "White", "laps": 257, "yards": 6425}, {"name": "Christian", "team": "Black", "laps": 232, "yards": 5800}]}, {"group": "Phelps", "swimmers": [{"name": "Mauro", "team": "Blue", "laps": 274, "yards": 6850}, {"name": "Naomi", "team": "Gray", "laps": 272, "yards": 6800}, {"name": "Evy", "team": "Blue", "laps": 264, "yards": 6600}, {"name": "Natalie", "team": "White", "laps": 240, "yards": 6000}, {"name": "Sophie", "team": "Black", "laps": 238, "yards": 5950}, {"name": "Kellan", "team": "Red", "laps": 232, "yards": 5800}, {"name": "Yareck", "team": "Black", "laps": 148, "yards": 3700}]}, {"group": "King", "swimmers": [{"name": "Caleb", "team": "Blue", "laps": 258, "yards": 6450}, {"name": "Susanna", "team": "Blue", "laps": 257, "yards": 6425}, {"name": "Alec", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Maeven", "team": "White", "laps": 224, "yards": 5600}, {"name": "Julian D.", "team": "Gray", "laps": 179, "yards": 4475}, {"name": "Solomon", "team": "Red", "laps": 178, "yards": 4450}, {"name": "Rebeca", "team": "Red", "laps": 128, "yards": 3200}, {"name": "Jessica", "team": "Gray", "laps": 86, "yards": 2150}]}, {"group": "Dressel", "swimmers": [{"name": "Jasmine", "team": "Black", "laps": 152, "yards": 3800}, {"name": "Melany", "team": "Gray", "laps": 144, "yards": 3600}, {"name": "Val", "team": "Red", "laps": 122, "yards": 3050}, {"name": "Miles", "team": "Blue", "laps": 76, "yards": 1900}]}, {"group": "Louganis (divers)", "divers": [{"name": "Julian U-A", "team": "Gray", "dives": 161}, {"name": "Selah", "team": "Blue", "dives": 105}, {"name": "Renee", "team": "White", "dives": 101}, {"name": "Andria", "team": "Black", "dives": 90}]}], "note": "One lap = 25 yards. Team places are based on average laps per swimmer, so teams with fewer swimmers aren't penalized."},
+ "swimathon": {"public": false, "title": "Swim-A-Thon 2026", "date": "Saturday, Nov 21", "totalYards": 182775, "teams": [{"name": "White", "swimmers": [{"name": "Santi", "laps": 330}, {"name": "AJ", "laps": 330}, {"name": "Ava", "laps": 257}, {"name": "Natalie", "laps": 240}, {"name": "Maeven", "laps": 224}], "divers": [{"name": "Renee", "dives": 101}], "totalLaps": 1381, "avg": 276.2, "yards": 34525, "place": 1}, {"name": "Blue", "swimmers": [{"name": "Luvan", "laps": 338}, {"name": "Angel", "laps": 288}, {"name": "Mauro", "laps": 274}, {"name": "Evy", "laps": 264}, {"name": "Caleb", "laps": 258}, {"name": "Susanna", "laps": 257}, {"name": "Miles", "laps": 76}], "divers": [{"name": "Selah", "dives": 105}], "totalLaps": 1755, "avg": 250.7, "yards": 43875, "place": 2}, {"name": "Red", "swimmers": [{"name": "JP", "laps": 358}, {"name": "Lauren", "laps": 342}, {"name": "Megan", "laps": 259}, {"name": "Kellan", "laps": 232}, {"name": "Solomon", "laps": 178}, {"name": "Rebeca", "laps": 128}, {"name": "Val", "laps": 122}], "divers": [], "totalLaps": 1619, "avg": 231.3, "yards": 40475, "place": 3}, {"name": "Gray", "swimmers": [{"name": "Liam", "laps": 352}, {"name": "Naomi", "laps": 272}, {"name": "Morgan", "laps": 261}, {"name": "Julian D.", "laps": 179}, {"name": "Melany", "laps": 144}, {"name": "Jessica", "laps": 86}], "divers": [{"name": "Julian U-A", "dives": 161}], "totalLaps": 1294, "avg": 215.7, "yards": 32350, "place": 4}, {"name": "Black", "swimmers": [{"name": "Milo", "laps": 260}, {"name": "Sophie", "laps": 238}, {"name": "Christian", "laps": 232}, {"name": "Alec", "laps": 232}, {"name": "Jasmine", "laps": 152}, {"name": "Yareck", "laps": 148}], "divers": [{"name": "Andria", "dives": 90}], "totalLaps": 1262, "avg": 210.3, "yards": 31550, "place": 5}], "swimmers": [{"name": "JP", "group": "Ledecky", "team": "Red", "laps": 358, "yards": 8950}, {"name": "Liam", "group": "Ledecky", "team": "Gray", "laps": 352, "yards": 8800}, {"name": "Lauren", "group": "Ledecky", "team": "Red", "laps": 342, "yards": 8550}, {"name": "Luvan", "group": "Ledecky", "team": "Blue", "laps": 338, "yards": 8450}, {"name": "Santi", "group": "Manuel", "team": "White", "laps": 330, "yards": 8250}, {"name": "AJ", "group": "Ledecky", "team": "White", "laps": 330, "yards": 8250}, {"name": "Angel", "group": "Manuel", "team": "Blue", "laps": 288, "yards": 7200}, {"name": "Mauro", "group": "Phelps", "team": "Blue", "laps": 274, "yards": 6850}, {"name": "Naomi", "group": "Phelps", "team": "Gray", "laps": 272, "yards": 6800}, {"name": "Evy", "group": "Phelps", "team": "Blue", "laps": 264, "yards": 6600}, {"name": "Morgan", "group": "Manuel", "team": "Gray", "laps": 261, "yards": 6525}, {"name": "Milo", "group": "Ledecky", "team": "Black", "laps": 260, "yards": 6500}, {"name": "Megan", "group": "Manuel", "team": "Red", "laps": 259, "yards": 6475}, {"name": "Caleb", "group": "King", "team": "Blue", "laps": 258, "yards": 6450}, {"name": "Ava", "group": "Manuel", "team": "White", "laps": 257, "yards": 6425}, {"name": "Susanna", "group": "King", "team": "Blue", "laps": 257, "yards": 6425}, {"name": "Natalie", "group": "Phelps", "team": "White", "laps": 240, "yards": 6000}, {"name": "Sophie", "group": "Phelps", "team": "Black", "laps": 238, "yards": 5950}, {"name": "Christian", "group": "Manuel", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Kellan", "group": "Phelps", "team": "Red", "laps": 232, "yards": 5800}, {"name": "Alec", "group": "King", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Maeven", "group": "King", "team": "White", "laps": 224, "yards": 5600}, {"name": "Julian D.", "group": "King", "team": "Gray", "laps": 179, "yards": 4475}, {"name": "Solomon", "group": "King", "team": "Red", "laps": 178, "yards": 4450}, {"name": "Jasmine", "group": "Dressel", "team": "Black", "laps": 152, "yards": 3800}, {"name": "Yareck", "group": "Phelps", "team": "Black", "laps": 148, "yards": 3700}, {"name": "Melany", "group": "Dressel", "team": "Gray", "laps": 144, "yards": 3600}, {"name": "Rebeca", "group": "King", "team": "Red", "laps": 128, "yards": 3200}, {"name": "Val", "group": "Dressel", "team": "Red", "laps": 122, "yards": 3050}, {"name": "Jessica", "group": "King", "team": "Gray", "laps": 86, "yards": 2150}, {"name": "Miles", "group": "Dressel", "team": "Blue", "laps": 76, "yards": 1900}], "divers": [{"name": "Julian U-A", "team": "Gray", "dives": 161}, {"name": "Selah", "team": "Blue", "dives": 105}, {"name": "Renee", "team": "White", "dives": 101}, {"name": "Andria", "team": "Black", "dives": 90}], "groups": [{"group": "Ledecky", "swimmers": [{"name": "JP", "team": "Red", "laps": 358, "yards": 8950}, {"name": "Liam", "team": "Gray", "laps": 352, "yards": 8800}, {"name": "Lauren", "team": "Red", "laps": 342, "yards": 8550}, {"name": "Luvan", "team": "Blue", "laps": 338, "yards": 8450}, {"name": "AJ", "team": "White", "laps": 330, "yards": 8250}, {"name": "Milo", "team": "Black", "laps": 260, "yards": 6500}]}, {"group": "Manuel", "swimmers": [{"name": "Santi", "team": "White", "laps": 330, "yards": 8250}, {"name": "Angel", "team": "Blue", "laps": 288, "yards": 7200}, {"name": "Morgan", "team": "Gray", "laps": 261, "yards": 6525}, {"name": "Megan", "team": "Red", "laps": 259, "yards": 6475}, {"name": "Ava", "team": "White", "laps": 257, "yards": 6425}, {"name": "Christian", "team": "Black", "laps": 232, "yards": 5800}]}, {"group": "Phelps", "swimmers": [{"name": "Mauro", "team": "Blue", "laps": 274, "yards": 6850}, {"name": "Naomi", "team": "Gray", "laps": 272, "yards": 6800}, {"name": "Evy", "team": "Blue", "laps": 264, "yards": 6600}, {"name": "Natalie", "team": "White", "laps": 240, "yards": 6000}, {"name": "Sophie", "team": "Black", "laps": 238, "yards": 5950}, {"name": "Kellan", "team": "Red", "laps": 232, "yards": 5800}, {"name": "Yareck", "team": "Black", "laps": 148, "yards": 3700}]}, {"group": "King", "swimmers": [{"name": "Caleb", "team": "Blue", "laps": 258, "yards": 6450}, {"name": "Susanna", "team": "Blue", "laps": 257, "yards": 6425}, {"name": "Alec", "team": "Black", "laps": 232, "yards": 5800}, {"name": "Maeven", "team": "White", "laps": 224, "yards": 5600}, {"name": "Julian D.", "team": "Gray", "laps": 179, "yards": 4475}, {"name": "Solomon", "team": "Red", "laps": 178, "yards": 4450}, {"name": "Rebeca", "team": "Red", "laps": 128, "yards": 3200}, {"name": "Jessica", "team": "Gray", "laps": 86, "yards": 2150}]}, {"group": "Dressel", "swimmers": [{"name": "Jasmine", "team": "Black", "laps": 152, "yards": 3800}, {"name": "Melany", "team": "Gray", "laps": 144, "yards": 3600}, {"name": "Val", "team": "Red", "laps": 122, "yards": 3050}, {"name": "Miles", "team": "Blue", "laps": 76, "yards": 1900}]}, {"group": "Louganis (divers)", "divers": [{"name": "Julian U-A", "team": "Gray", "dives": 161}, {"name": "Selah", "team": "Blue", "dives": 105}, {"name": "Renee", "team": "White", "dives": 101}, {"name": "Andria", "team": "Black", "dives": 90}]}], "note": "One lap = 25 yards. Team places are based on average laps per swimmer, so teams with fewer swimmers aren't penalized."},
  "alert": {"h": "NEW DATE: Warsaw meet is Thursday, Dec 17 (home)", "text": "The postponed meet vs. Warsaw is now **Thursday, December 17** at the GCS Aquatic Center. **Diving starts at 5:30 PM.**\n\n**Parents: please sign up again** for timing, concessions and the computer table. Sign-ups from Dec 12 did not carry over.", "link": "#workers", "linkLabel": "Sign up to help", "until": "2026-12-17"},
  "quickLinks": [
  {
@@ -161,6 +161,229 @@ window.NEWSLETTER = {
 },
  "workerApi": "https://script.google.com/macros/s/AKfycbw4O038bKHbrOf7jVuoG1xJKRNbRgHLvJfHO1ib_bhji-evfAPRPaZYySJULLCC2nYyvw/exec",
  "issues": [
+  {
+   "id": "2026-12-28",
+   "season": "2026-27",
+   "theme": "newyear",
+   "draft": "Hidden until Coach Rupp publishes it.",
+   "kicker": "Week of Dec 28, 2026",
+   "stats": [],
+   "shouts": [],
+   "callouts": [],
+   "links": [],
+   "title": "Welcome Back & Happy New Year!",
+   "surveyNote": "📝 Please complete this week's **Athlete Survey**.",
+   "intro": [
+    {
+     "hype": "🎉 **Welcome back, Redhawks!** A big week to finish 2026 and kick off the second half of the season."
+    },
+    "I hope everyone had a good holiday and was able to **rest, relax and have some fun**.",
+    "This week we come back strong, ready for the second part of the season. The first 3 days are **jam-packed**: Monday is the **Alumni Meet**, Tuesday is our **2nd concession stand**, and Wednesday is **100×100s**."
+   ],
+   "sections": [
+    {
+     "h": "🎊 This week's big 3",
+     "style": "nye",
+     "body": [
+      {
+       "cards": [
+        {
+         "icon": "🏊",
+         "d": "Mon, Dec 28",
+         "h": "Alumni Meet",
+         "t": "Swimmers arrive 5:45 PM"
+        },
+        {
+         "icon": "🏀",
+         "d": "Tue, Dec 29",
+         "h": "Conces­sions",
+         "t": "At GHS · 2 shifts"
+        },
+        {
+         "icon": "🥞",
+         "d": "Wed, Dec 30",
+         "h": "100×100s",
+         "t": "8 AM–noon + breakfast"
+        }
+       ]
+      },
+      "Two of these happen **outside the pool** and need our attention. Details for all three are below."
+     ]
+    },
+    {
+     "h": "🎄 12 Days of Swim-mas",
+     "body": [
+      "On Thursday we had a fun **12 Days of Christmas practice**, and we uploaded pictures to the **Swim & Dive Instagram**. It was a good way to end the week and start celebrating the holiday.",
+      {
+       "btn": {
+        "label": "Swim & Dive Instagram",
+        "url": "https://www.instagram.com/goshenhs.swimdive/"
+       }
+      }
+     ]
+    },
+    {
+     "h": "🏊 Alumni Meet · Mon, Dec 28",
+     "style": "hot",
+     "body": [
+      "**40 GHS alumni** are coming back to swim tomorrow night, including **Coach Rick** and, for those who remember, **Coach Katie**!",
+      "It won't be a long meet. The alumni swim mostly **25s and 50s**, with some **fun relays** and a **diving showcase** (each diver does 3 dives).",
+      {
+       "h": "Swimmers: arrive at 5:45 PM",
+       "tone": "red",
+       "list": [
+        "Help put in the **touch pads** and **move 1 lane line** (we're not putting in the extra lanes, just moving one over).",
+        "Alumni warm up at **6:00 PM** and the meet starts at **6:30 PM**."
+       ]
+      },
+      "We put this on the calendar as a fun event, but also as a way to **connect the past with the future**. We often look at the record boards or the top 10 and see names, but there's no connection. It's just a list of names. We're trying to **put some names to faces**.",
+      "The response from former swimmers and divers has been overwhelming, though finding the best time wasn't easy this year with the holiday on Friday.",
+      "Under **IHSAA rules**, the current team can't compete against the alumni, but they'll be here to **help run the meet**. We don't need as much setup as a normal meet. This is a chance for them to **meet and connect with former GHS swimmers and divers**, see what they can still do, see former teammates and support each other.",
+      {
+       "h": "Team jobs",
+       "tone": "gold",
+       "list": [
+        "⏱️ **Timers**",
+        "💵 **Collecting donations**",
+        "🍿 **Possibly the concession stand** (waiting to hear back from Athletics)"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "🏀 Concession stand · Tue, Dec 29",
+     "body": [
+      "Our 2nd concession stand is **Tuesday at GHS** for the **Boys Basketball Holiday Tournament**. There are **4 games**, and each shift works **2 games**.",
+      {
+       "h": "Where to be",
+       "tone": "blue",
+       "list": [
+        "☀️ **Morning shift:** you'll be excused from practice early to get to **GHS by 9:45 AM**.",
+        "🌙 **Afternoon/evening shift:** stay at the pool to finish practice, then report to **GHS at 3:45 PM**."
+       ]
+      },
+      "Some people on the team still haven't signed up. **Working the concession stand is a TEAM expectation: if you're on the team, you're expected to work a shift.** I'll send out the workers list later today.",
+      {
+       "btn": {
+        "label": "Concessions Sign-Up",
+        "url": "https://docs.google.com/spreadsheets/d/1RNro8e3CoAfCDM8XLqGx2hhWlWIkK7QOKgYXu766Jvs/edit"
+       }
+      }
+     ]
+    },
+    {
+     "h": "🥞 100×100s + breakfast · Wed, Dec 30",
+     "body": [
+      "Wednesday is **100×100s**, a team tradition for more years than I can count! Practice runs a little longer than usual (**8 AM–noon**), so we eat **breakfast together** afterward. It's a fun time for the kids to eat together after a long practice.",
+      "Thank you to everyone who signed up to help. **A few things are still left on the list**, and I'll have the **paper products** set up.",
+      {
+       "btn": {
+        "label": "100×100s Breakfast Sign-Up",
+        "url": "https://www.signupgenius.com/go/10C0844AAAF28ABFBCF8-68409017-annual"
+       }
+      }
+     ]
+    }
+   ],
+   "schedule": [
+    {
+     "dow": "Mon",
+     "date": "Dec 28",
+     "items": [
+      {
+       "time": "8:00–11:00 AM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      },
+      {
+       "time": "5:45 PM",
+       "what": "🏊 Alumni Meet: swimmers arrive to help (meet starts 6:30)",
+       "where": "Pool",
+       "tag": "event"
+      }
+     ]
+    },
+    {
+     "dow": "Tue",
+     "date": "Dec 29",
+     "items": [
+      {
+       "time": "8:00–11:00 AM",
+       "what": "Practice (morning concession shift leaves early)",
+       "where": "Pool",
+       "tag": "pool"
+      },
+      {
+       "time": "9:45 AM",
+       "what": "🏀 Morning concession shift arrives",
+       "where": "GHS",
+       "tag": "event"
+      },
+      {
+       "time": "3:45 PM",
+       "what": "🏀 Afternoon/evening concession shift arrives",
+       "where": "GHS",
+       "tag": "event"
+      }
+     ]
+    },
+    {
+     "dow": "Wed",
+     "date": "Dec 30",
+     "items": [
+      {
+       "time": "8:00 AM–noon",
+       "what": "🥞 100×100s + team breakfast",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Thu",
+     "date": "Dec 31",
+     "items": [
+      {
+       "time": "8:00–11:00 AM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Fri",
+     "date": "Jan 1",
+     "items": [
+      {
+       "time": "12:00–2:00 PM",
+       "what": "🎉 New Year's Day practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    },
+    {
+     "dow": "Sat",
+     "date": "Jan 2",
+     "items": [
+      {
+       "time": "7:00–10:00 AM",
+       "what": "Practice",
+       "where": "Pool",
+       "tag": "pool"
+      }
+     ]
+    }
+   ],
+   "survey": [
+    {
+     "label": "Athlete Survey",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLScxWIupHskEzQqLBiZAyLc2bH_nFl09lqJ4cgZOLupKcjQzcg/viewform"
+    }
+   ]
+  },
   {
    "id": "2026-12-21",
    "season": "2026-27",

@@ -309,6 +309,41 @@ main #sitealert{padding-block:16px 0}
 .pie-key span{color:#5B6570}
 .pie-foot{color:#1F2328;margin:8px 0 0}
 
+/* ===== Per-issue theme: "newyear" (midnight + gold, confetti) ===== */
+#view[data-issue-theme="newyear"] .issue-head{position:relative;overflow:hidden;border-radius:18px;padding:22px 18px 20px;color:#fff;
+ background:
+  radial-gradient(circle,#FFD54A 0 2px,transparent 2.5px) 0 0/46px 52px,
+  radial-gradient(circle,#F2F2F2 0 1.5px,transparent 2px) 20px 14px/58px 44px,
+  radial-gradient(circle,#E0435B 0 2px,transparent 2.5px) 34px 30px/64px 70px,
+  radial-gradient(circle,#B48CFF 0 1.5px,transparent 2px) 8px 40px/52px 60px,
+  linear-gradient(160deg,#060D24,#14224F 55%,#2B1B5E);box-shadow:0 6px 20px rgba(6,13,36,.35)}
+#view[data-issue-theme="newyear"] .issue-head::after{content:"🎆";position:absolute;right:12px;top:8px;font-size:44px;opacity:.95;pointer-events:none}
+#view[data-issue-theme="newyear"] .issue-head::before{content:"✨";position:absolute;right:62px;bottom:8px;font-size:24px;pointer-events:none}
+#view[data-issue-theme="newyear"] .issue-head h2{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.35),0 0 8px #060D24;padding-right:46px}
+#view[data-issue-theme="newyear"] .issue-head .kicker{color:#FFD54A!important}
+#view[data-issue-theme="newyear"] .hype-line{background:linear-gradient(135deg,#0B1736,#2B1B5E 60%,#6A3FB5);box-shadow:0 4px 16px rgba(11,23,54,.35);position:relative;overflow:hidden}
+#view[data-issue-theme="newyear"] .hype-line strong,#view[data-issue-theme="newyear"] .hype-line b{color:#FFD54A}
+#view[data-issue-theme="newyear"] .jump{border-color:#C9A227;color:#8A6A00!important}
+#view[data-issue-theme="newyear"] section h3{color:#1E2A5A}
+#view[data-issue-theme="newyear"] section h3::after{background:linear-gradient(90deg,#D4AF37,transparent)}
+#view[data-issue-theme="newyear"] .sec-hot h3{color:#B3122E}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #view[data-issue-theme="newyear"] section:not(.sec-nye):not(.sec-hot) h3{color:#FFD54A}}
+:root[data-theme="dark"] #view[data-issue-theme="newyear"] section:not(.sec-nye):not(.sec-hot) h3{color:#FFD54A}
+.sec-nye{position:relative;overflow:hidden;border:3px solid #D4AF37;border-radius:18px;padding:16px 16px 10px;color:#fff;
+ background:
+  radial-gradient(circle,#FFD54A 0 1.6px,transparent 2px) 0 0/40px 46px,
+  radial-gradient(circle,rgba(255,255,255,.8) 0 1.2px,transparent 1.6px) 14px 22px/54px 40px,
+  radial-gradient(circle,#E0435B 0 1.6px,transparent 2px) 28px 8px/60px 64px,
+  linear-gradient(160deg,#0B1736,#1B2A63 60%,#2B1B5E)}
+.sec-nye h3{color:#FFD54A!important;font-size:24px;text-shadow:0 0 6px #0B1736,0 0 3px #0B1736}
+.sec-nye h3::after{background:linear-gradient(90deg,#FFD54A,transparent)!important}
+.sec-nye .prose p,.sec-nye .prose li{color:#EEF1FF;text-shadow:0 0 4px #0B1736}.sec-nye .prose strong,.sec-nye .prose b{color:#FFD54A}
+.sec-nye .prose a{color:#FFE48A}
+.nye-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.nye-card{background:rgba(255,255,255,.1);border:2px solid rgba(255,213,74,.75);border-radius:14px;padding:10px 8px;text-align:center;display:flex;flex-direction:column;gap:3px;min-width:0}
+.nye-card .nc-ic{font-size:30px;line-height:1}.nye-card .nc-d{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#FFD54A}
+.nye-card b{font-size:15px;color:#fff;line-height:1.15;overflow-wrap:break-word}.nye-card span{font-size:12.5px;color:#DCE2FF;line-height:1.25}
+@media (max-width:420px){.nye-card b{font-size:13.5px}.nye-card span{font-size:11.5px}.nye-card .nc-ic{font-size:26px}}
 /* ===== Per-issue theme: "frost" (icy blue winter break) ===== */
 #view[data-issue-theme="frost"] .kicker{color:#1565A6}
 #view[data-issue-theme="frost"] .hype-line{background:linear-gradient(135deg,#0B3D6B,#1F7FC4 55%,#5EC4F2);box-shadow:0 4px 16px rgba(11,61,107,.35);position:relative;overflow:hidden}
@@ -634,7 +669,7 @@ function renderResults(R){
   if(R.teams&&R.teams.length) h+=`<h4>Team standings</h4><div class="tablewrap"><table class="res-tbl"><thead><tr><th>Place</th><th>Team</th><th>Distance</th></tr></thead><tbody>${R.teams.map(t=>`<tr${t.place==1?' class="first"':""}><td>${td(t.place)}</td><td>${td(t.name)}</td><td>${tdd(t.distance)}</td></tr>`).join("")}</tbody></table></div>`;
   if(R.groups&&R.groups.length) h+=`<h4>Training group winners</h4><div class="tablewrap"><table class="res-tbl"><thead><tr><th>Group</th><th>Winner</th><th>Distance</th></tr></thead><tbody>${R.groups.map(g=>`<tr><td>${td(g.group)}</td><td>${td(g.winner)}</td><td>${tdd(g.distance)}</td></tr>`).join("")}</tbody></table></div>`;
   if(R.note) h+=`<p class="res-cap">${inl(R.note)}</p>`;
-  if(R.fullLink&&SAT) h+=`<div class="btns"><a class="btn primary" href="#swimathon">See everyone's laps & group rankings</a></div>`;
+  if(R.fullLink&&SAT&&(PREVIEW||SAT.public)) h+=`<div class="btns"><a class="btn primary" href="#swimathon">See everyone's laps & group rankings</a></div>`;
   return h+`</div></section>`;
 }
 document.addEventListener("click",e=>{const a=e.target.closest("[data-jump]");if(!a)return;e.preventDefault();const t=document.getElementById(a.dataset.jump);if(t)t.scrollIntoView({behavior:"smooth"})});
@@ -670,6 +705,7 @@ function bodyItem(p){
   if(p.signup)return `<div class="signup-box"><p class="sb-h">${esc(p.signup.h)}</p>${(p.signup.body||[]).map(bodyItem).join("")}</div>`;
   if(p.qrs)return `<div class="qrs">${p.qrs.map(q=>`<div class="qr"><img src="${esc(q.img)}" alt="QR code: ${esc(q.label)}"><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.label)}</a></div>`).join("")}</div>`;
   if(p.snowmen)return `<div class="snowmen" aria-hidden="true">${esc(p.snowmen)}</div>`;
+  if(p.cards)return `<div class="nye-cards">${p.cards.map(c=>`<div class="nye-card"><div class="nc-ic" aria-hidden="true">${esc(c.icon||"")}</div><div class="nc-d">${esc(c.d)}</div><b>${inl(c.h)}</b><span>${inl(c.t||"")}</span></div>`).join("")}</div>`;
   if(p.chips)return `<ul class="chips">${p.chips.map(c=>`<li>${esc(c.t)}${c.n?`<b>${esc(String(c.n))}</b>`:""}</li>`).join("")}</ul>`;
   if(p.btn)return `<div class="btns"><a class="btn primary${p.btn.tone?" btn-"+esc(p.btn.tone):""}" href="${esc(p.btn.url)}" target="_blank" rel="noopener">${esc(p.btn.label)} ↗</a></div>`;
   if(p.collapse)return `<details class="more"><summary>${esc(p.collapse)}</summary><div>${p.items.map(bodyItem).join("")}</div></details>`;
@@ -728,7 +764,7 @@ function issueText(is){
   (is.lead||[]).forEach(x=>{L.push(x.h.toUpperCase());x.body.forEach(p=>typeof p==="object"?(p.list||[]).forEach(y=>L.push("• "+plain(y))):L.push(plain(p),""))});
   if(is.scoreboard){L.push((is.scoreboard.title||"Scoreboard").toUpperCase());is.scoreboard.meets.forEach(m=>{L.push(m.name);(m.rows||[]).forEach(r=>L.push(`   ${plain(r.who)}: ${r.score} (${r.res})`));if(m.champ)L.push("   "+plain(m.champ)+(m.champSub?" – "+plain(m.champSub):""))});L.push("")}
   if(is.stats.length){is.stats.forEach(s=>L.push(`• ${s.n} – ${plain(s.l)}`));L.push("")}
-  is.sections.forEach(s=>{L.push(s.h.toUpperCase());const _f=p=>typeof p==="object"&&p.collapse?p.items:[p];s.body.flatMap(_f).forEach(p=>{if(typeof p==="object"&&(p.snowmen||p.qrs||p.scoreboard))return;if(typeof p==="object"&&p.signup){L.push(p.signup.h.toUpperCase());p.signup.body.forEach(x=>{if(typeof x==="string")L.push(plain(x));else if(x.btn)L.push(x.btn.label+": "+x.btn.url)});L.push("");return}if(typeof p==="object"&&p.hcal){L.push((p.hcal.h||"Calendar").toUpperCase());(p.hcal.days||[]).forEach(d=>L.push("• "+d.d+": "+[d.time,d.label].filter(Boolean).join(" ")));(p.hcal.notes||[]).forEach(n=>L.push("• "+plain(n)));L.push("");return}if(typeof p==="object"&&p.pie){L.push(p.pie.h.toUpperCase());p.pie.items.forEach(x=>L.push("• "+x.t+": "+x.n));L.push("");return}if(typeof p==="object"&&p.btn){L.push(p.btn.label+": "+p.btn.url,"");return}if(typeof p==="object"&&p.chips){L.push(p.chips.map(c=>c.t+(c.n?" ("+c.n+")":"")).join(", "),"");return}if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
+  is.sections.forEach(s=>{L.push(s.h.toUpperCase());const _f=p=>typeof p==="object"&&p.collapse?p.items:[p];s.body.flatMap(_f).forEach(p=>{if(typeof p==="object"&&(p.snowmen||p.qrs||p.scoreboard))return;if(typeof p==="object"&&p.signup){L.push(p.signup.h.toUpperCase());p.signup.body.forEach(x=>{if(typeof x==="string")L.push(plain(x));else if(x.btn)L.push(x.btn.label+": "+x.btn.url)});L.push("");return}if(typeof p==="object"&&p.hcal){L.push((p.hcal.h||"Calendar").toUpperCase());(p.hcal.days||[]).forEach(d=>L.push("• "+d.d+": "+[d.time,d.label].filter(Boolean).join(" ")));(p.hcal.notes||[]).forEach(n=>L.push("• "+plain(n)));L.push("");return}if(typeof p==="object"&&p.cards){p.cards.forEach(c=>L.push("• "+c.d+": "+plain(c.h)+(c.t?" ("+plain(c.t)+")":"")));L.push("");return}if(typeof p==="object"&&p.pie){L.push(p.pie.h.toUpperCase());p.pie.items.forEach(x=>L.push("• "+x.t+": "+x.n));L.push("");return}if(typeof p==="object"&&p.btn){L.push(p.btn.label+": "+p.btn.url,"");return}if(typeof p==="object"&&p.chips){L.push(p.chips.map(c=>c.t+(c.n?" ("+c.n+")":"")).join(", "),"");return}if(typeof p==="object"){L.push(p.h.toUpperCase());p.list.forEach(x=>L.push("• "+plain(x)));if(p.foot)L.push(plain(p.foot));L.push("")}else L.push(plain(p),"")});(s.priorities||[]).forEach((x,k)=>L.push((k+1)+". "+x));if(s.priorities)L.push("")});
   if(is.surveyCorner){const sc=is.surveyCorner;L.push((sc.title||"Survey Corner").toUpperCase());if(sc.intro)L.push(plain(sc.intro));(sc.blocks||[]).forEach(b=>{L.push(b.h+": "+b.items.map(x=>(x.t||x)+(x.n>1?" ×"+x.n:"")).join(", "));if(b.answer)L.push(plain(b.answer))});if(sc.tip){L.push(sc.tip.h.toUpperCase()+(sc.tip.stat?" ("+sc.tip.stat+" "+plain(sc.tip.statLabel)+")":""));sc.tip.body.forEach(p=>L.push(plain(p)));(sc.tip.list||[]).forEach(p=>L.push("• "+plain(p)))}L.push("")}
   if(is.shoutGroups){L.push("SHOUT-OUTS");is.shoutGroups.forEach(g=>{L.push(g.label);L.push("   "+g.names.join(", "))});L.push("")}
   if(is.shouts.length){L.push((is.shoutTitle||"Shout-outs").toUpperCase());is.shouts.forEach(s=>L.push(`• ${plain(s.who)} – ${plain(s.why)}`));L.push("")}
